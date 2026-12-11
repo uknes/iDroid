@@ -25,11 +25,11 @@ jobs:
           out=$(mktemp -d)
           javac --release 8 -d "$out" app/src/dev/idroid/panel/GpuDriver.java tests/app/GpuDriverTest.java
           java -cp "$out" dev.idroid.panel.GpuDriverTest
-          bash -n scripts/build-gpu.sh scripts/fetch-panvk.sh scripts/probe-panvk.sh
+          for script in scripts/build-gpu.sh scripts/fetch-panvk.sh scripts/probe-panvk.sh; do bash -n "$script"; done
           sh -n scripts/build-apk.sh
       - name: Android NDK and build tools
         run: |
-          sdkmanager "ndk;29.0.14206865"
+          test -d "$ANDROID_HOME/ndk/29.0.14206865" || sdkmanager "ndk;29.0.14206865"
           echo "ANDROID_NDK=$ANDROID_HOME/ndk/29.0.14206865" >> "$GITHUB_ENV"
           sudo apt-get update
           sudo apt-get install -y cmake ninja-build pkg-config clang
