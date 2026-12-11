@@ -1,0 +1,79 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Fork-only bring-up: compile an Android host without building or publishing an APK.
+name: Mali host probe
+on:
+  push:
+    branches: [gpu/mali-panvk-bringup]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mali-probe-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  probe:
+    if: github.repository == 'uknes/iDroid'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      RVG_COMMITTED_METALLIBS: 1
+    steps:
+      - uses: actions/checkout@v7
+      - name: Host-side regression tests
+        run: |
+          set -eu
+          out=$(mktemp -d)
+          javac --release 8 -d "$out" app/src/dev/idroid/panel/GpuDriver.java tests/app/GpuDriverTest.java
+          java -cp "$out" dev.idroid.panel.GpuDriverTest
+          bash -n scripts/build-gpu.sh scripts/fetch-panvk.sh scripts/probe-panvk.sh
+          sh -n scripts/build-apk.sh
+      - name: Android NDK and build tools
+        run: |
+          sdkmanager "ndk;29.0.14206865"
+          echo "ANDROID_NDK=$ANDROID_HOME/ndk/29.0.14206865" >> "$GITHUB_ENV"
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build pkg-config clang
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            work/src/reims-vgpu
+            work/src/metal2vulkan
+          key: mali-probe-${{ runner.os }}-${{ hashFiles('gpu/sources.lock', 'gpu/patches/**') }}
+      - name: Prepare pinned GPU sources
+        run: |
+          scripts/gpu-sources.sh reims-vgpu metal2vulkan libadrenotools
+          cd work/src/reims-vgpu
+          rustup toolchain install
+          rustup target add aarch64-linux-android
+      - name: Check pinned PanVK Android release
+        run: |
+          bash scripts/fetch-panvk.sh "$RUNNER_TEMP/panvk"
+          readelf -h "$RUNNER_TEMP/panvk/libvulkan_panfrost.so"
+          readelf -d "$RUNNER_TEMP/panvk/libvulkan_panfrost.so"
+          readelf -h "$RUNNER_TEMP/panvk/libvulkan_panfrost.so" | grep -q AArch64
+      - name: Compile native graphics host and loader
+        run: scripts/build-gpu.sh lib host shim
+      - name: Prepare isolated probe artifact
+        run: |
+          mkdir -p out
+          cp build/gpu/host/bin/gpu-host build/gpu/host/bin/reims-vgpu-compile out/
+          cp build/gpu/host/lib/libreims_vgpu.so out/
+          cp build/gpu/driver/lib*.so out/
+          cp scripts/fetch-panvk.sh scripts/probe-panvk.sh out/
+          cp docs/gpu/mali-panvk-bringup.md gpu/sources.lock LICENSE out/
+          mkdir -p out/licenses
+          cp work/src/libadrenotools/LICENSE out/licenses/libadrenotools.txt
+          cp work/src/libadrenotools/lib/linkernsbypass/LICENSE out/licenses/linkernsbypass.txt
+          for src in reims-vgpu metal2vulkan; do
+            mkdir -p "out/licenses/$src"
+            find "work/src/$src" -maxdepth 1 -type f -iname 'license*' -exec cp {} "out/licenses/$src/" \;
+          done
+          git rev-parse HEAD > out/SOURCE_COMMIT
+          (cd out && sha256sum *.so gpu-host reims-vgpu-compile > SHA256SUMS)
+      - uses: actions/upload-artifact@v7
+        with:
+          name: mali-host-probe-${{ github.sha }}
+          path: out/
+          if-no-files-found: error
