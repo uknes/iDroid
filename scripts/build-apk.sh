@@ -67,7 +67,22 @@ if [ -f build/gpu/host/bin/gpu-host ] && [ -d build/gpu/bundle/reims-graphics.bu
   else
     echo "build-apk.sh: no build/gpu/driver: no Turnip where the device's driver is below the floor"
   fi
+  # An experimental, locally supplied Android PanVK ICD. The normal APK carries none.
+  # Use the same Android loader shim as Turnip, but leave the Vulkan capability check intact.
+  if [ -n "${PANVK:-}" ]; then
+    if [ ! -f "$PANVK" ] || [ ! -s "${PANVK_NOTICES:-}" ] || \
+       [ ! -f "$O/lib/arm64-v8a/libidroid_vulkan.so" ]; then
+      echo "build-apk.sh: PANVK requires an Android driver, its PANVK_NOTICES and the driver shim" >&2
+      exit 1
+    fi
+    cp "$PANVK" "$O/lib/arm64-v8a/libvulkan_panfrost.so"
+    (cd "$O" && zip -q base.apk lib/arm64-v8a/libvulkan_panfrost.so)
+  fi
 else
+  if [ -n "${PANVK:-}" ]; then
+    echo "build-apk.sh: PANVK requires a complete GPU build" >&2
+    exit 1
+  fi
   echo "build-apk.sh: no build/gpu: the app will draw on the CPU"
 fi
 # The firmware's preparation on the device (tools/fwprep, Go with cgo for LZFSE): what the
@@ -98,6 +113,12 @@ fi
 if [ -f "$O/lib/arm64-v8a/libvulkan_freedreno.so" ]; then
   mkdir -p "$O/assets"
   cat build/gpu/driver/LICENSES.txt >> "$O/assets/NOTICES.txt"
+  (cd "$O" && zip -q base.apk assets/NOTICES.txt)
+fi
+if [ -f "$O/lib/arm64-v8a/libvulkan_panfrost.so" ]; then
+  mkdir -p "$O/assets"
+  printf '\n== Experimental PanVK driver ==\n' >> "$O/assets/NOTICES.txt"
+  cat "$PANVK_NOTICES" >> "$O/assets/NOTICES.txt"
   (cd "$O" && zip -q base.apk assets/NOTICES.txt)
 fi
 if [ -f build/camera/ISP.mediacapture ]; then
