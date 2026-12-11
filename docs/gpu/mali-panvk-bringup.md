@@ -38,8 +38,10 @@ notices. Keep its source revision and SHA-256 with test results. No driver
 is fetched automatically or committed. Normal builds do not include PanVK.
 The app tries the system driver first, then the packaged alternatives,
 remembering the successful candidate until a system or app update. PanVK's
-loader must not silently fall back to the stock driver on an explicit load
-failure. The same probe and CPU fallback as before apply.
+loader must not silently fall back to the stock driver. The shim checks the
+actual Vulkan 1.2 driver identity (`VK_DRIVER_ID_MESA_PANVK`) in a temporary
+instance before the runtime initializes. The same capability probe and CPU
+fallback as before apply. This identity check is not a rendering test.
 
 Do not replace any system libraries. Follow the project's signing and
 [trademark rules](../../TRADEMARKS.md) before distributing a changed APK.
@@ -69,8 +71,9 @@ adb shell cmd gpu vkjson > vulkan-stock.json
 ```
 
 Use the first-run graphics probe and share its logs before restarting.
-Verify that the log names the actual PanVK ICD, that the GPU host accepts
-its device and that the compiler helper uses the same ICD. A stock-driver
+Verify that `libidroid_vulkan` reports the actual PanVK device and driver ID
+20, that the GPU host accepts its device and that the compiler helper uses
+the same ICD. A stock-driver
 capability dump does not prove what the alternate ICD exposes.
 
 Only after the probe succeeds, boot the full system, then run the existing
