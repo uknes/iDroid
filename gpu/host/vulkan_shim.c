@@ -48,27 +48,33 @@ static int is_panvk(PFN_vkGetInstanceProcAddr get) {
         (PFN_vkDestroyInstance)get(instance, "vkDestroyInstance");
     PFN_vkEnumeratePhysicalDevices enumerate =
         (PFN_vkEnumeratePhysicalDevices)get(instance, "vkEnumeratePhysicalDevices");
+    PFN_vkGetPhysicalDeviceProperties basic =
+        (PFN_vkGetPhysicalDeviceProperties)get(instance, "vkGetPhysicalDeviceProperties");
     PFN_vkGetPhysicalDeviceProperties2 properties =
         (PFN_vkGetPhysicalDeviceProperties2)get(instance, "vkGetPhysicalDeviceProperties2");
     int accepted = 0;
-    if (enumerate && properties) {
+    if (destroy && enumerate && basic && properties) {
         // The phone exposes one physical device. Do not let a different device
         // satisfy the check while the runtime might later choose another.
         uint32_t count = 0;
         VkPhysicalDevice device = VK_NULL_HANDLE;
         if (enumerate(instance, &count, NULL) == VK_SUCCESS && count == 1 &&
             enumerate(instance, &count, &device) == VK_SUCCESS && count == 1) {
-            VkPhysicalDeviceDriverProperties driver = {
-                .sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_DRIVER_PROPERTIES,
-            };
-            VkPhysicalDeviceProperties2 props = {
-                .sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PROPERTIES_2,
-                .pNext = &driver,
-            };
-            properties(device, &props);
-            fprintf(stderr, "libidroid_vulkan: device %s, driver %s (id %u)\n",
-                    props.properties.deviceName, driver.driverName, (unsigned)driver.driverID);
-            accepted = driver.driverID == VK_DRIVER_ID_MESA_PANVK;
+            VkPhysicalDeviceProperties device_props;
+            basic(device, &device_props);
+            if (device_props.apiVersion >= VK_API_VERSION_1_2) {
+                VkPhysicalDeviceDriverProperties driver = {
+                    .sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_DRIVER_PROPERTIES,
+                };
+                VkPhysicalDeviceProperties2 props = {
+                    .sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PROPERTIES_2,
+                    .pNext = &driver,
+                };
+                properties(device, &props);
+                fprintf(stderr, "libidroid_vulkan: device %s, driver %s (id %u)\n",
+                        props.properties.deviceName, driver.driverName, (unsigned)driver.driverID);
+                accepted = driver.driverID == VK_DRIVER_ID_MESA_PANVK;
+            }
         }
     }
     if (destroy) destroy(instance, NULL);
