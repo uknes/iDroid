@@ -12,11 +12,13 @@
 // vendor's, with its hooks from IDROID_VULKAN_HOOK_DIR (the package's native library directory),
 // and hands every call to it. The system's loader stays the one that presents: Android's
 // swapchain is the loader's, over the driver's VK_ANDROID_native_buffer. Where adrenotools opens
-// nothing, the system's loader with the vendor's driver, as without --driver.
+// nothing, the system's loader with the vendor's driver, as without --driver, unless
+// IDROID_VULKAN_REQUIRE_DRIVER=1 asks for an explicit failure instead.
 #include <dlfcn.h>
 #include <pthread.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
 #include <adrenotools/driver.h>
 
@@ -31,6 +33,7 @@ static void open_loader(void) {
     const char* hooks = getenv("IDROID_VULKAN_HOOK_DIR");
     const char* name = getenv("IDROID_VULKAN_DRIVER_NAME");
     if (!name) name = "libvulkan_freedreno.so";
+    const char* require_driver = getenv("IDROID_VULKAN_REQUIRE_DRIVER");
     void* loader = NULL;
     if (dir && hooks)
         loader = adrenotools_open_libvulkan(RTLD_NOW, ADRENOTOOLS_DRIVER_CUSTOM, NULL, hooks, dir,
@@ -38,6 +41,11 @@ static void open_loader(void) {
     if (loader) {
         fprintf(stderr, "libidroid_vulkan: the driver %s%s\n", dir, name);
     } else {
+        if (require_driver && !strcmp(require_driver, "1")) {
+            fprintf(stderr, "libidroid_vulkan: requested driver %s%s could not be loaded\n",
+                    dir ? dir : "", name);
+            return;
+        }
         fprintf(stderr, "libidroid_vulkan: no driver %s%s: the system's\n", dir ? dir : "", name);
         loader = dlopen("libvulkan.so", RTLD_NOW | RTLD_LOCAL);
     }
