@@ -13,6 +13,30 @@ explores typed stand-ins for null descriptors but does not establish support
 for this device. Do not spoof feature bits or assume that a passing probe
 means the system can render correctly.
 
+## Isolated host probe before building an APK
+
+The fork-only Mali host probe workflow builds the Android GPU host and loader
+on Linux, without Xcode or an iOS firmware. Its artifact does not contain an
+APK or the third-party PanVK binary. Download and unpack the artifact from
+the fork's Actions tab. On a computer with adb and bash (Git Bash on Windows),
+connect the Xiaomi, authorize USB debugging, and run from the extracted folder:
+
+```sh
+bash probe-panvk.sh .
+```
+
+The script downloads the exact Android arm64 PanVK 26.3.1 release binary
+from the driver's publisher and verifies the published SHA-256. It stages
+only a dedicated probe directory under the installed debuggable iDroid app,
+runs the host as that app's user and captures `panvk-probe.log`. It does not
+install an APK, change the firmware, or require root. Send the full log
+even if the probe fails. The expected positive evidence is the actual
+Mesa PanVK driver identity plus the host's listening message, not a green
+check from the stock driver. A probe result does not prove Metal rendering.
+
+The workflow and pinned download are experimental fork infrastructure.
+Do not include them in an upstream PR unless the maintainers want them.
+
 ## Experimental build
 
 [PanVK on Android kbase](https://github.com/zenithblue-oss/panvk-kbase-android)
