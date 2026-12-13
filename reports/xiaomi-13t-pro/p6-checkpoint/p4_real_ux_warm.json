@@ -1,0 +1,750 @@
+{
+  "layer": "iDroid panel#61111",
+  "timestamp": "2026-12-13T21:20:21Z",
+  "telemetryBefore": {
+    "cpuFreqKHz": [
+      220000,
+      2200000,
+      1800000
+    ],
+    "thermal": [
+      "Temperature{mValue=23.9, mType=2, mName=BATTERY, mStatus=0}",
+      "Temperature{mValue=29.444, mType=5, mName=POWER_AMPLIFIER, mStatus=0}",
+      "Temperature{mValue=45.864, mType=0, mName=CPU, mStatus=0}",
+      "Temperature{mValue=45.638, mType=1, mName=GPU, mStatus=0}",
+      "Temperature{mValue=36.1, mType=2, mName=BATTERY, mStatus=0}",
+      "Temperature{mValue=43.316, mType=3, mName=SKIN, mStatus=0}",
+      "Temperature{mValue=42.745, mType=5, mName=POWER_AMPLIFIER, mStatus=0}",
+      "Temperature{mValue=45.638, mType=9, mName=NPU, mStatus=0}"
+    ],
+    "meminfo": [
+      "Native Heap     8874     8836       24    13506     9764    41452    33412     4013",
+      "Unknown      398      320       72      548      628",
+      "Native Heap:     8836                           9764",
+      "Graphics:    71429                          71429",
+      "Unknown:                                    4208",
+      "TOTAL PSS:   133972            TOTAL RSS:   197325       TOTAL SWAP PSS:    19092"
+    ]
+  },
+  "workloads": {
+    "homeScroll": {
+      "surfaceFlinger": {
+        "refreshHz": 120.0,
+        "totalDisplayedFrames": 127,
+        "duplicateVsyncFrames": 0,
+        "completeWorkload": {
+          "count": 126,
+          "totalMs": 3058.2,
+          "actualDisplayedFps": 41.2,
+          "meanMs": 24.27,
+          "p50Ms": 16.62,
+          "p95Ms": 66.26,
+          "p99Ms": 99.47,
+          "p999Ms": 149.14,
+          "minMs": 8.23,
+          "maxMs": 149.14,
+          "over8_33ms": 108,
+          "over16_67ms": 61,
+          "over33_33ms": 17,
+          "over50ms": 7,
+          "over100ms": 1
+        },
+        "animationPeriodsUnder100ms": {
+          "count": 125,
+          "totalMs": 2909.1,
+          "actualDisplayedFps": 42.97,
+          "meanMs": 23.27,
+          "p50Ms": 16.6,
+          "p95Ms": 49.76,
+          "p99Ms": 74.62,
+          "p999Ms": 99.47,
+          "minMs": 8.23,
+          "maxMs": 99.47,
+          "over8_33ms": 107,
+          "over16_67ms": 60,
+          "over33_33ms": 16,
+          "over50ms": 6,
+          "over100ms": 0
+        },
+        "sfPresentOffsetMs": {
+          "count": 127,
+          "totalMs": 2647.4,
+          "actualDisplayedFps": 47.97,
+          "meanMs": 20.85,
+          "p50Ms": 19.73,
+          "p95Ms": 35.63,
+          "p99Ms": 44.3,
+          "p999Ms": 44.33,
+          "minMs": 14.56,
+          "maxMs": 44.33,
+          "over8_33ms": 127,
+          "over16_67ms": 102,
+          "over33_33ms": 7,
+          "over50ms": 0,
+          "over100ms": 0
+        }
+      },
+      "gpuHost": {
+        "completions": 226,
+        "gpuWindowSec": 5.1,
+        "gpuExecTotalMs": 3429.6,
+        "gpuExecPerCompletionMs": 15.18,
+        "gpuIdlePct": 32.8,
+        "completionSeenAfterGpuEndedMs": {
+          "p50List": [
+            5,
+            5,
+            4,
+            4,
+            3
+          ],
+          "p95Max": 12,
+          "max": 15
+        },
+        "swapToPictureMs": {
+          "medianList": [
+            28.4,
+            36.1,
+            35.8,
+            37.4,
+            24.0
+          ],
+          "max": 99.3
+        },
+        "displayPresents": 209,
+        "displayDropped": 0
+      },
+      "perfetto": {
+        "frameTimeline": [],
+        "topCpuProcesses": [
+          {
+            "process": "backboardd",
+            "cpuMs": 3188.73,
+            "slices": 13550
+          },
+          {
+            "process": "SpringBoard",
+            "cpuMs": 2821.23,
+            "slices": 7418
+          },
+          {
+            "process": "reims-vgpu.grap",
+            "cpuMs": 1525.83,
+            "slices": 4014
+          },
+          {
+            "process": "surfaceflinger",
+            "cpuMs": 768.85,
+            "slices": 789
+          },
+          {
+            "process": "libgpuhost.so",
+            "cpuMs": 666.11,
+            "slices": 8780
+          },
+          {
+            "process": "kswapd0",
+            "cpuMs": 643.66,
+            "slices": 224
+          },
+          {
+            "process": "WidgetRenderer_",
+            "cpuMs": 587.32,
+            "slices": 2033
+          },
+          {
+            "process": "egram.messenger",
+            "cpuMs": 561.86,
+            "slices": 930
+          },
+          {
+            "process": "m2v-complete",
+            "cpuMs": 445.78,
+            "slices": 5106
+          },
+          {
+            "process": "m2v-submit",
+            "cpuMs": 404.15,
+            "slices": 1127
+          },
+          {
+            "process": "reims-vgpu.wind",
+            "cpuMs": 395.12,
+            "slices": 1001
+          },
+          {
+            "process": "m2v-blocks",
+            "cpuMs": 357.84,
+            "slices": 1145
+          }
+        ],
+        "schedRunnableDelays": [],
+        "cpuFreqMhz": [
+          {
+            "cpu": 0,
+            "minMhz": 220.0,
+            "avgMhz": 803.0,
+            "maxMhz": 1400.0
+          },
+          {
+            "cpu": 4,
+            "minMhz": 400.0,
+            "avgMhz": 1360.0,
+            "maxMhz": 2200.0
+          },
+          {
+            "cpu": 7,
+            "minMhz": 1800.0,
+            "avgMhz": 1979.0,
+            "maxMhz": 2200.0
+          }
+        ]
+      }
+    },
+    "settingsLaunchAndScroll": {
+      "surfaceFlinger": {
+        "refreshHz": 120.0,
+        "totalDisplayedFrames": 125,
+        "duplicateVsyncFrames": 0,
+        "completeWorkload": {
+          "count": 124,
+          "totalMs": 2213.0,
+          "actualDisplayedFps": 56.03,
+          "meanMs": 17.85,
+          "p50Ms": 16.57,
+          "p95Ms": 41.44,
+          "p99Ms": 66.31,
+          "p999Ms": 99.44,
+          "minMs": 8.09,
+          "maxMs": 99.44,
+          "over8_33ms": 75,
+          "over16_67ms": 32,
+          "over33_33ms": 9,
+          "over50ms": 3,
+          "over100ms": 0
+        },
+        "animationPeriodsUnder100ms": {
+          "count": 124,
+          "totalMs": 2213.0,
+          "actualDisplayedFps": 56.03,
+          "meanMs": 17.85,
+          "p50Ms": 16.57,
+          "p95Ms": 41.44,
+          "p99Ms": 66.31,
+          "p999Ms": 99.44,
+          "minMs": 8.09,
+          "maxMs": 99.44,
+          "over8_33ms": 75,
+          "over16_67ms": 32,
+          "over33_33ms": 9,
+          "over50ms": 3,
+          "over100ms": 0
+        },
+        "sfPresentOffsetMs": {
+          "count": 125,
+          "totalMs": 2409.6,
+          "actualDisplayedFps": 51.87,
+          "meanMs": 19.28,
+          "p50Ms": 19.75,
+          "p95Ms": 22.72,
+          "p99Ms": 29.47,
+          "p999Ms": 34.53,
+          "minMs": 13.46,
+          "maxMs": 34.53,
+          "over8_33ms": 125,
+          "over16_67ms": 94,
+          "over33_33ms": 1,
+          "over50ms": 0,
+          "over100ms": 0
+        }
+      },
+      "gpuHost": {
+        "completions": 258,
+        "gpuWindowSec": 5.1,
+        "gpuExecTotalMs": 2116.5,
+        "gpuExecPerCompletionMs": 8.2,
+        "gpuIdlePct": 58.5,
+        "completionSeenAfterGpuEndedMs": {
+          "p50List": [
+            3,
+            2,
+            3,
+            2,
+            1
+          ],
+          "p95Max": 9,
+          "max": 15
+        },
+        "swapToPictureMs": {
+          "medianList": [
+            42.0,
+            17.7,
+            18.2,
+            30.4,
+            21.2
+          ],
+          "max": 177.3
+        },
+        "displayPresents": 211,
+        "displayDropped": 0
+      },
+      "perfetto": {
+        "frameTimeline": [],
+        "topCpuProcesses": [
+          {
+            "process": "Preferences",
+            "cpuMs": 4766.76,
+            "slices": 12847
+          },
+          {
+            "process": "backboardd",
+            "cpuMs": 2504.5,
+            "slices": 14380
+          },
+          {
+            "process": "reims-vgpu.grap",
+            "cpuMs": 1684.83,
+            "slices": 5778
+          },
+          {
+            "process": "SpringBoard",
+            "cpuMs": 1303.85,
+            "slices": 4571
+          },
+          {
+            "process": "HeapTaskDaemon",
+            "cpuMs": 929.55,
+            "slices": 839
+          },
+          {
+            "process": "runningboardd",
+            "cpuMs": 898.54,
+            "slices": 4816
+          },
+          {
+            "process": "surfaceflinger",
+            "cpuMs": 750.89,
+            "slices": 896
+          },
+          {
+            "process": "libgpuhost.so",
+            "cpuMs": 646.15,
+            "slices": 11460
+          },
+          {
+            "process": "egram.messenger",
+            "cpuMs": 625.19,
+            "slices": 965
+          },
+          {
+            "process": "launchd",
+            "cpuMs": 579.86,
+            "slices": 2074
+          },
+          {
+            "process": "kswapd0",
+            "cpuMs": 555.13,
+            "slices": 223
+          },
+          {
+            "process": "m2v-complete",
+            "cpuMs": 389.03,
+            "slices": 5976
+          }
+        ],
+        "schedRunnableDelays": [],
+        "cpuFreqMhz": [
+          {
+            "cpu": 0,
+            "minMhz": 220.0,
+            "avgMhz": 813.0,
+            "maxMhz": 1400.0
+          },
+          {
+            "cpu": 4,
+            "minMhz": 400.0,
+            "avgMhz": 1457.0,
+            "maxMhz": 2200.0
+          },
+          {
+            "cpu": 7,
+            "minMhz": 1800.0,
+            "avgMhz": 1988.0,
+            "maxMhz": 2200.0
+          }
+        ]
+      }
+    },
+    "controlCenter": {
+      "surfaceFlinger": {
+        "refreshHz": 120.0,
+        "totalDisplayedFrames": 107,
+        "duplicateVsyncFrames": 0,
+        "completeWorkload": {
+          "count": 106,
+          "totalMs": 4840.7,
+          "actualDisplayedFps": 21.9,
+          "meanMs": 45.67,
+          "p50Ms": 33.15,
+          "p95Ms": 99.47,
+          "p99Ms": 248.68,
+          "p999Ms": 920.15,
+          "minMs": 8.28,
+          "maxMs": 920.15,
+          "over8_33ms": 101,
+          "over16_67ms": 85,
+          "over33_33ms": 27,
+          "over50ms": 13,
+          "over100ms": 5
+        },
+        "animationPeriodsUnder100ms": {
+          "count": 101,
+          "totalMs": 3216.0,
+          "actualDisplayedFps": 31.41,
+          "meanMs": 31.84,
+          "p50Ms": 33.14,
+          "p95Ms": 66.3,
+          "p99Ms": 91.2,
+          "p999Ms": 99.47,
+          "minMs": 8.28,
+          "maxMs": 99.47,
+          "over8_33ms": 96,
+          "over16_67ms": 80,
+          "over33_33ms": 22,
+          "over50ms": 8,
+          "over100ms": 0
+        },
+        "sfPresentOffsetMs": {
+          "count": 107,
+          "totalMs": 3049.0,
+          "actualDisplayedFps": 35.09,
+          "meanMs": 28.5,
+          "p50Ms": 28.5,
+          "p95Ms": 44.13,
+          "p99Ms": 46.99,
+          "p999Ms": 48.7,
+          "minMs": 13.82,
+          "maxMs": 48.7,
+          "over8_33ms": 107,
+          "over16_67ms": 98,
+          "over33_33ms": 33,
+          "over50ms": 0,
+          "over100ms": 0
+        }
+      },
+      "gpuHost": {
+        "completions": 169,
+        "gpuWindowSec": 4.7,
+        "gpuExecTotalMs": 2767.3,
+        "gpuExecPerCompletionMs": 16.37,
+        "gpuIdlePct": 41.1,
+        "completionSeenAfterGpuEndedMs": {
+          "p50List": [
+            1,
+            1,
+            3,
+            4
+          ],
+          "p95Max": 10,
+          "max": 13
+        },
+        "swapToPictureMs": {
+          "medianList": [
+            25.8,
+            71.7,
+            59.8,
+            55.0
+          ],
+          "max": 91.9
+        },
+        "displayPresents": 108,
+        "displayDropped": 0
+      },
+      "perfetto": {
+        "frameTimeline": [],
+        "topCpuProcesses": [
+          {
+            "process": "SpringBoard",
+            "cpuMs": 2726.35,
+            "slices": 6932
+          },
+          {
+            "process": "backboardd",
+            "cpuMs": 1886.08,
+            "slices": 9524
+          },
+          {
+            "process": "kswapd0",
+            "cpuMs": 1631.41,
+            "slices": 567
+          },
+          {
+            "process": "Preferences",
+            "cpuMs": 1251.87,
+            "slices": 3984
+          },
+          {
+            "process": "reims-vgpu.grap",
+            "cpuMs": 1161.02,
+            "slices": 3240
+          },
+          {
+            "process": "runningboardd",
+            "cpuMs": 1081.55,
+            "slices": 4943
+          },
+          {
+            "process": "launchd",
+            "cpuMs": 711.62,
+            "slices": 1935
+          },
+          {
+            "process": "egram.messenger",
+            "cpuMs": 452.16,
+            "slices": 759
+          },
+          {
+            "process": "IntelligenceInt",
+            "cpuMs": 413.19,
+            "slices": 1440
+          },
+          {
+            "process": "logd",
+            "cpuMs": 365.48,
+            "slices": 2483
+          },
+          {
+            "process": "libgpuhost.so",
+            "cpuMs": 353.25,
+            "slices": 7860
+          },
+          {
+            "process": "m2v-blocks",
+            "cpuMs": 337.55,
+            "slices": 1314
+          }
+        ],
+        "schedRunnableDelays": [],
+        "cpuFreqMhz": [
+          {
+            "cpu": 0,
+            "minMhz": 220.0,
+            "avgMhz": 767.0,
+            "maxMhz": 1300.0
+          },
+          {
+            "cpu": 4,
+            "minMhz": 400.0,
+            "avgMhz": 1269.0,
+            "maxMhz": 2200.0
+          },
+          {
+            "cpu": 7,
+            "minMhz": 1800.0,
+            "avgMhz": 1973.0,
+            "maxMhz": 2200.0
+          }
+        ]
+      }
+    },
+    "spotlight": {
+      "surfaceFlinger": {
+        "refreshHz": 120.0,
+        "totalDisplayedFrames": 126,
+        "duplicateVsyncFrames": 0,
+        "completeWorkload": {
+          "count": 125,
+          "totalMs": 3629.7,
+          "actualDisplayedFps": 34.44,
+          "meanMs": 29.04,
+          "p50Ms": 24.96,
+          "p95Ms": 41.44,
+          "p99Ms": 66.26,
+          "p999Ms": 157.41,
+          "minMs": 8.22,
+          "maxMs": 157.41,
+          "over8_33ms": 118,
+          "over16_67ms": 108,
+          "over33_33ms": 9,
+          "over50ms": 2,
+          "over100ms": 1
+        },
+        "animationPeriodsUnder100ms": {
+          "count": 124,
+          "totalMs": 3472.3,
+          "actualDisplayedFps": 35.71,
+          "meanMs": 28.0,
+          "p50Ms": 24.96,
+          "p95Ms": 41.43,
+          "p99Ms": 49.74,
+          "p999Ms": 66.26,
+          "minMs": 8.22,
+          "maxMs": 66.26,
+          "over8_33ms": 117,
+          "over16_67ms": 107,
+          "over33_33ms": 8,
+          "over50ms": 1,
+          "over100ms": 0
+        },
+        "sfPresentOffsetMs": {
+          "count": 126,
+          "totalMs": 3372.4,
+          "actualDisplayedFps": 37.36,
+          "meanMs": 26.77,
+          "p50Ms": 27.22,
+          "p95Ms": 35.5,
+          "p99Ms": 39.89,
+          "p999Ms": 42.51,
+          "minMs": 13.86,
+          "maxMs": 42.51,
+          "over8_33ms": 126,
+          "over16_67ms": 121,
+          "over33_33ms": 13,
+          "over50ms": 0,
+          "over100ms": 0
+        }
+      },
+      "gpuHost": {
+        "completions": 157,
+        "gpuWindowSec": 6.0,
+        "gpuExecTotalMs": 3633.3,
+        "gpuExecPerCompletionMs": 23.14,
+        "gpuIdlePct": 39.4,
+        "completionSeenAfterGpuEndedMs": {
+          "p50List": [
+            2,
+            2,
+            4,
+            4,
+            3
+          ],
+          "p95Max": 13,
+          "max": 15
+        },
+        "swapToPictureMs": {
+          "medianList": [
+            21.2,
+            54.2,
+            58.6,
+            54.3,
+            54.5
+          ],
+          "max": 69.9
+        },
+        "displayPresents": 155,
+        "displayDropped": 0
+      },
+      "perfetto": {
+        "frameTimeline": [],
+        "topCpuProcesses": [
+          {
+            "process": "SpringBoard",
+            "cpuMs": 2552.5,
+            "slices": 6905
+          },
+          {
+            "process": "kswapd0",
+            "cpuMs": 2306.95,
+            "slices": 641
+          },
+          {
+            "process": "backboardd",
+            "cpuMs": 2173.1,
+            "slices": 10624
+          },
+          {
+            "process": "reims-vgpu.grap",
+            "cpuMs": 1386.25,
+            "slices": 3869
+          },
+          {
+            "process": "Preferences",
+            "cpuMs": 1083.4,
+            "slices": 4547
+          },
+          {
+            "process": "runningboardd",
+            "cpuMs": 951.89,
+            "slices": 4368
+          },
+          {
+            "process": "launchd",
+            "cpuMs": 662.86,
+            "slices": 2029
+          },
+          {
+            "process": "surfaceflinger",
+            "cpuMs": 473.67,
+            "slices": 566
+          },
+          {
+            "process": "libgpuhost.so",
+            "cpuMs": 460.19,
+            "slices": 8689
+          },
+          {
+            "process": "egram.messenger",
+            "cpuMs": 444.53,
+            "slices": 830
+          },
+          {
+            "process": "logd",
+            "cpuMs": 419.72,
+            "slices": 2893
+          },
+          {
+            "process": "m2v-blocks",
+            "cpuMs": 328.73,
+            "slices": 1443
+          }
+        ],
+        "schedRunnableDelays": [],
+        "cpuFreqMhz": [
+          {
+            "cpu": 0,
+            "minMhz": 220.0,
+            "avgMhz": 865.0,
+            "maxMhz": 1300.0
+          },
+          {
+            "cpu": 4,
+            "minMhz": 400.0,
+            "avgMhz": 1530.0,
+            "maxMhz": 2200.0
+          },
+          {
+            "cpu": 7,
+            "minMhz": 1800.0,
+            "avgMhz": 1970.0,
+            "maxMhz": 2200.0
+          }
+        ]
+      }
+    }
+  },
+  "telemetryAfter": {
+    "cpuFreqKHz": [
+      1300000,
+      2200000,
+      2200000
+    ],
+    "thermal": [
+      "Temperature{mValue=23.9, mType=2, mName=BATTERY, mStatus=0}",
+      "Temperature{mValue=29.444, mType=5, mName=POWER_AMPLIFIER, mStatus=0}",
+      "Temperature{mValue=67.307, mType=0, mName=CPU, mStatus=0}",
+      "Temperature{mValue=67.307, mType=1, mName=GPU, mStatus=0}",
+      "Temperature{mValue=36.1, mType=2, mName=BATTERY, mStatus=0}",
+      "Temperature{mValue=47.408, mType=3, mName=SKIN, mStatus=0}",
+      "Temperature{mValue=45.134, mType=5, mName=POWER_AMPLIFIER, mStatus=0}",
+      "Temperature{mValue=67.641, mType=9, mName=NPU, mStatus=0}"
+    ],
+    "meminfo": [
+      "Native Heap     6799     6760       20    15582     7684    41452    33411     4013",
+      "Unknown      345      288       52      580      568",
+      "Native Heap:     6760                           7684",
+      "Graphics:    71429                          71429",
+      "Unknown:                                    3984",
+      "TOTAL PSS:   130116            TOTAL RSS:   185325       TOTAL SWAP PSS:    21964"
+    ]
+  }
+}
