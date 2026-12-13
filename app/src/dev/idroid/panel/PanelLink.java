@@ -9,7 +9,7 @@ import java.net.InetSocketAddress;
 import java.net.Socket;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
-import java.util.concurrent.LinkedBlockingQueue;
+import java.util.ArrayDeque;
 
 /**
  * The client end of ikernel's panel link (kernel/hostlink.h): frames, the panel's power
@@ -55,7 +55,9 @@ final class PanelLink {
     private final Listener listener;
     private final android.content.Context context;
     private MotionSensors sensors;
-    private final LinkedBlockingQueue<byte[]> outgoing = new LinkedBlockingQueue<>();
+    private final Object queueLock = new Object();
+    private final ArrayDeque<byte[]> inputQueue = new ArrayDeque<>();
+    private final ArrayDeque<byte[]> sensorQueue = new ArrayDeque<>();
     private volatile boolean running = true;
     private boolean started;
     private int port = PORT;
@@ -97,6 +99,9 @@ final class PanelLink {
         }
         if (r != null) r.interrupt();
         if (w != null) w.interrupt();
+        synchronized (queueLock) {
+            queueLock.notifyAll();
+        }
         if (ms != null) ms.quit();
     }
 
@@ -107,40 +112,56 @@ final class PanelLink {
     synchronized void touch(long nanos, int finger, int phase, float x, float y) {
         if (nanos != touchTime) {
             touchTime = nanos;
-            send(packet(TIME).putLong(nanos).putLong(0));
+            ByteBuffer b = ByteBuffer.allocate(40).order(ByteOrder.LITTLE_ENDIAN)
+                    .putInt(TIME).putLong(nanos).putLong(0)
+                    .putInt(TOUCH).putInt(finger).putInt(phase).putFloat(x).putFloat(y);
+            sendInput(b);
+        } else {
+            sendInput(packet(TOUCH).putInt(finger).putInt(phase).putFloat(x).putFloat(y));
         }
-        send(packet(TOUCH).putInt(finger).putInt(phase).putFloat(x).putFloat(y));
     }
 
     /** Pointer movement (relative pixels, or normalized 0..1 with POINTER_ABSOLUTE) and button mask. */
     synchronized void pointer(long nanos, int buttons, int flags, float x, float y) {
-        time(nanos);
-        send(packet(POINTER).putInt(buttons).putInt(flags).putFloat(x).putFloat(y));
+        if (nanos != touchTime) {
+            touchTime = nanos;
+            ByteBuffer b = ByteBuffer.allocate(40).order(ByteOrder.LITTLE_ENDIAN)
+                    .putInt(TIME).putLong(nanos).putLong(0)
+                    .putInt(POINTER).putInt(buttons).putInt(flags).putFloat(x).putFloat(y);
+            sendInput(b);
+        } else {
+            sendInput(packet(POINTER).putInt(buttons).putInt(flags).putFloat(x).putFloat(y));
+        }
     }
 
     /** A motion sensor's sample (MotionSensors), taken at `nanos` of the monotonic clock. */
     synchronized void sensor(long nanos, int sensor, float x, float y, float z) {
         // A stalled writer must not build a backlog of samples ahead of touches. The
         // orientation is sent only when it changes: never left out.
-        if (sensor != MotionSensors.ORIENTATION && outgoing.size() > 8) return;
-        time(nanos);
-        send(packet(SENSOR).putInt(sensor).putFloat(x).putFloat(y).putFloat(z));
+        boolean urgent = sensor == MotionSensors.ORIENTATION;
+        if (!urgent && sensorBacklog() > 8) return;
+        ByteBuffer b;
+        if (nanos != touchTime) {
+            touchTime = nanos;
+            b = ByteBuffer.allocate(40).order(ByteOrder.LITTLE_ENDIAN)
+                    .putInt(TIME).putLong(nanos).putLong(0)
+                    .putInt(SENSOR).putInt(sensor).putFloat(x).putFloat(y).putFloat(z);
+        } else {
+            b = packet(SENSOR).putInt(sensor).putFloat(x).putFloat(y).putFloat(z);
+        }
+        if (urgent) sendInput(b); else sendSensor(b);
     }
 
     /** Device motion: attitude x, y, z, w, rotation rate, user acceleration (hostlink.h). */
     synchronized void deviceMotion(long nanos, float[] m) {
-        if (outgoing.size() > 8) return;
-        time(nanos);
-        ByteBuffer b = ByteBuffer.allocate(48).order(ByteOrder.LITTLE_ENDIAN).putInt(DEVICE_MOTION);
+        if (sensorBacklog() > 8) return;
+        boolean withTime = nanos != touchTime;
+        if (withTime) touchTime = nanos;
+        ByteBuffer b = ByteBuffer.allocate(withTime ? 68 : 48).order(ByteOrder.LITTLE_ENDIAN);
+        if (withTime) b.putInt(TIME).putLong(nanos).putLong(0);
+        b.putInt(DEVICE_MOTION);
         for (float v : m) b.putFloat(v);
-        send(b.putInt(0));
-    }
-
-    private void time(long nanos) {
-        if (nanos != touchTime) {
-            touchTime = nanos;
-            send(packet(TIME).putLong(nanos).putLong(0));
-        }
+        sendSensor(b.putInt(0));
     }
 
     void key(int usage, boolean down) {
@@ -178,7 +199,30 @@ final class PanelLink {
     }
 
     private void send(ByteBuffer packet) {
-        if (socket != null) outgoing.offer(packet.array());
+        sendInput(packet);
+    }
+
+    private void sendInput(ByteBuffer packet) {
+        if (socket == null) return;
+        synchronized (queueLock) {
+            inputQueue.addLast(packet.array());
+            queueLock.notify();
+        }
+    }
+
+    private void sendSensor(ByteBuffer packet) {
+        if (socket == null) return;
+        synchronized (queueLock) {
+            if (sensorQueue.size() > 8) return;
+            sensorQueue.addLast(packet.array());
+            queueLock.notify();
+        }
+    }
+
+    private int sensorBacklog() {
+        synchronized (queueLock) {
+            return sensorQueue.size();
+        }
     }
 
     private void readLoop() {
@@ -191,7 +235,10 @@ final class PanelLink {
                 s.setTcpNoDelay(true);
                 synchronized (this) {  // a new server has no time for the touches yet
                     if (!running) break;
-                    outgoing.clear();
+                    synchronized (queueLock) {
+                        inputQueue.clear();
+                        sensorQueue.clear();
+                    }
                     touchTime = 0;
                     socket = s;
                 }
@@ -238,16 +285,45 @@ final class PanelLink {
     }
 
     private void writeLoop() {
+        byte[] batch = new byte[1024];
         while (running) {
+            int len = 0;
+            byte[] single = null;
+            synchronized (queueLock) {
+                while (running && inputQueue.isEmpty() && sensorQueue.isEmpty()) {
+                    try {
+                        queueLock.wait();
+                    } catch (InterruptedException e) {
+                        return;
+                    }
+                }
+                if (!running) return;
+                // Always prioritize touch/key/pointer input ahead of motion sensor samples.
+                ArrayDeque<byte[]> q = !inputQueue.isEmpty() ? inputQueue : sensorQueue;
+                byte[] first = q.pollFirst();
+                if (first == null) continue;
+                if (q.isEmpty()) {
+                    single = first;
+                } else {
+                    if (first.length > batch.length) batch = new byte[first.length];
+                    System.arraycopy(first, 0, batch, 0, first.length);
+                    len = first.length;
+                    while (!q.isEmpty()) {
+                        byte[] next = q.peekFirst();
+                        if (len + next.length > batch.length) break;
+                        q.pollFirst();
+                        System.arraycopy(next, 0, batch, len, next.length);
+                        len += next.length;
+                    }
+                }
+            }
+            Socket s = socket;
+            if (s == null) continue;
             try {
-                byte[] packet = outgoing.take();
-                Socket s = socket;
-                if (s == null) continue;
                 OutputStream out = s.getOutputStream();
-                out.write(packet);
+                if (single != null) out.write(single);
+                else out.write(batch, 0, len);
                 out.flush();
-            } catch (InterruptedException e) {
-                return;
             } catch (IOException e) {
                 // The reader notices the broken connection and reconnects.
             }
