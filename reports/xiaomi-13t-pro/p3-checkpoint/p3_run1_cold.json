@@ -1,0 +1,214 @@
+{
+  "layer": "iDroid panel#46741",
+  "timestamp": "2026-12-13T17:34:53Z",
+  "homeScroll": {
+    "refreshHz": 120.0,
+    "allFramesUnder500ms": {
+      "count": 115,
+      "meanMs": 25.66,
+      "meanFps": 38.97,
+      "p50Ms": 16.59,
+      "p50Fps": 60.3,
+      "p95Ms": 82.9,
+      "p99Ms": 149.21,
+      "minMs": 8.28,
+      "maxMs": 149.21
+    },
+    "animationFramesUnder60ms": {
+      "count": 108,
+      "meanMs": 20.26,
+      "meanFps": 49.35,
+      "p50Ms": 16.59,
+      "p50Fps": 60.3,
+      "p95Ms": 33.15,
+      "p99Ms": 49.73,
+      "minMs": 8.28,
+      "maxMs": 58.01
+    },
+    "stallsOver33ms": 9,
+    "stallsOver50ms": 8
+  },
+  "homeScrollGpuLog": [
+    "gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)",
+    "gpu-host: the frame hint: 11 frames in 1.10 s took 27.3 ms from swap to picture at the median (longest 36.2) against 6.25 ms; 32 threads",
+    "gpu-host: the frame hint: the session takes 32 of the 82 threads",
+    "gpu-host: the frame hint: 27 frames in 1.00 s took 37.5 ms from swap to picture at the median (longest 71.3) against 6.25 ms; 32 threads",
+    "gpu-host: the display: 27 frames to the app in 1.00 s (27 presents asked, 27 released, 0 dropped, 0 waits for release, 2 held)",
+    "gpu-host: the display: 48 frames to the app in 1.01 s (48 presents asked, 48 released, 0 dropped, 0 waits for release, 2 held)",
+    "gpu-host: the frame hint: 48 frames in 1.01 s took 35.9 ms from swap to picture at the median (longest 48.6) against 6.25 ms; 32 threads",
+    "gpu-host: the frame hint: the session takes 32 of the 82 threads"
+  ],
+  "settingsLaunch": {
+    "label": "Settings",
+    "sf": {
+      "refreshHz": 120.0,
+      "allFramesUnder500ms": {
+        "count": 84,
+        "meanMs": 34.93,
+        "meanFps": 28.63,
+        "p50Ms": 16.57,
+        "p50Fps": 60.4,
+        "p95Ms": 140.97,
+        "p99Ms": 422.61,
+        "minMs": 8.23,
+        "maxMs": 422.61
+      },
+      "animationFramesUnder60ms": {
+        "count": 74,
+        "meanMs": 14.34,
+        "meanFps": 69.76,
+        "p50Ms": 16.55,
+        "p50Fps": 60.4,
+        "p95Ms": 24.88,
+        "p99Ms": 58.01,
+        "minMs": 8.23,
+        "maxMs": 58.01
+      },
+      "stallsOver33ms": 11,
+      "stallsOver50ms": 11
+    },
+    "gpuLogHighlights": [
+      "gpu-host: the frame hint: 6 frames in 1.23 s took 38.8 ms from swap to picture at the median (longest 337.5) against 6.25 ms; 32 threads",
+      "gpu-host: the frame hint: the session takes 32 of the 77 threads",
+      "gpu-host: the frame hint: 29 frames in 1.18 s took 13.5 ms from swap to picture at the median (longest 273.1) against 6.25 ms; 32 threads",
+      "gpu-host: the frame hint: 53 frames in 1.00 s took 15.3 ms from swap to picture at the median (longest 60.1) against 6.25 ms; 32 threads"
+    ]
+  },
+  "settingsScroll": {
+    "refreshHz": 120.0,
+    "allFramesUnder500ms": {
+      "count": 124,
+      "meanMs": 16.85,
+      "meanFps": 59.36,
+      "p50Ms": 16.58,
+      "p50Fps": 60.3,
+      "p95Ms": 33.17,
+      "p99Ms": 66.31,
+      "minMs": 8.25,
+      "maxMs": 99.47
+    },
+    "animationFramesUnder60ms": {
+      "count": 121,
+      "meanMs": 15.35,
+      "meanFps": 65.16,
+      "p50Ms": 16.57,
+      "p50Fps": 60.3,
+      "p95Ms": 33.16,
+      "p99Ms": 49.73,
+      "minMs": 8.25,
+      "maxMs": 49.75
+    },
+    "stallsOver33ms": 6,
+    "stallsOver50ms": 3
+  },
+  "settingsScrollGpuLog": [
+    "gpu-host: the frame hint: the session takes 32 of the 73 threads",
+    "gpu-host: the display: 13 frames to the app in 1.36 s (13 presents asked, 13 released, 0 dropped, 0 waits for release, 2 held)",
+    "gpu-host: the frame hint: 13 frames in 1.36 s took 6.7 ms from swap to picture at the median (longest 536.7) against 6.25 ms; 32 threads",
+    "gpu-host: the frame hint: 55 frames in 1.00 s took 16.6 ms from swap to picture at the median (longest 151.1) against 6.25 ms; 32 threads",
+    "gpu-host: the display: 55 frames to the app in 1.01 s (55 presents asked, 55 released, 0 dropped, 0 waits for release, 2 held)",
+    "gpu-host: the frame hint: 65 frames in 1.00 s took 20.4 ms from swap to picture at the median (longest 75.7) against 6.25 ms; 32 threads",
+    "gpu-host: the display: 66 frames to the app in 1.01 s (66 presents asked, 66 released, 0 dropped, 0 waits for release, 2 held)"
+  ],
+  "notesLaunch": {
+    "label": "Notes",
+    "sf": {
+      "refreshHz": 120.0,
+      "allFramesUnder500ms": {
+        "count": 23,
+        "meanMs": 34.24,
+        "meanFps": 29.2,
+        "p50Ms": 16.58,
+        "p50Fps": 60.3,
+        "p95Ms": 66.38,
+        "p99Ms": 331.54,
+        "minMs": 8.28,
+        "maxMs": 331.54
+      },
+      "animationFramesUnder60ms": {
+        "count": 20,
+        "meanMs": 16.16,
+        "meanFps": 61.87,
+        "p50Ms": 16.58,
+        "p50Fps": 60.3,
+        "p95Ms": 49.76,
+        "p99Ms": 49.76,
+        "minMs": 8.28,
+        "maxMs": 49.76
+      },
+      "stallsOver33ms": 4,
+      "stallsOver50ms": 3
+    },
+    "gpuLogHighlights": [
+      "gpu-host: the frame hint: 38 frames in 1.72 s took 15.2 ms from swap to picture at the median (longest 40.5) against 6.25 ms; 32 threads"
+    ]
+  },
+  "spotlight": {
+    "refreshHz": 120.0,
+    "allFramesUnder500ms": {
+      "count": 125,
+      "meanMs": 14.26,
+      "meanFps": 70.15,
+      "p50Ms": 16.57,
+      "p50Fps": 60.4,
+      "p95Ms": 24.87,
+      "p99Ms": 33.16,
+      "minMs": 8.25,
+      "maxMs": 49.74
+    },
+    "animationFramesUnder60ms": {
+      "count": 125,
+      "meanMs": 14.26,
+      "meanFps": 70.15,
+      "p50Ms": 16.57,
+      "p50Fps": 60.4,
+      "p95Ms": 24.87,
+      "p99Ms": 33.16,
+      "minMs": 8.25,
+      "maxMs": 49.74
+    },
+    "stallsOver33ms": 1,
+    "stallsOver50ms": 0
+  },
+  "controlCenter": {
+    "refreshHz": 120.0,
+    "allFramesUnder500ms": {
+      "count": 57,
+      "meanMs": 38.96,
+      "meanFps": 25.66,
+      "p50Ms": 16.58,
+      "p50Fps": 60.3,
+      "p95Ms": 132.62,
+      "p99Ms": 339.79,
+      "minMs": 8.27,
+      "maxMs": 339.79
+    },
+    "animationFramesUnder60ms": {
+      "count": 48,
+      "meanMs": 19.68,
+      "meanFps": 50.81,
+      "p50Ms": 16.58,
+      "p50Fps": 60.3,
+      "p95Ms": 41.43,
+      "p99Ms": 49.74,
+      "minMs": 8.27,
+      "maxMs": 49.74
+    },
+    "stallsOver33ms": 15,
+    "stallsOver50ms": 9
+  },
+  "thermal": [
+    "Temperature{mValue=61.677, mType=0, mName=CPU, mStatus=0}",
+    "Temperature{mValue=61.659, mType=1, mName=GPU, mStatus=0}",
+    "Temperature{mValue=39.2, mType=2, mName=BATTERY, mStatus=0}",
+    "Temperature{mValue=50.937, mType=3, mName=SKIN, mStatus=3}",
+    "Temperature{mValue=49.824, mType=5, mName=POWER_AMPLIFIER, mStatus=0}",
+    "Temperature{mValue=61.659, mType=9, mName=NPU, mStatus=0}"
+  ],
+  "meminfo": [
+    "Native Heap    22468    22252      136       89    23536    41452    33743     3752",
+    "Native Heap:    22252                          23536",
+    "Graphics:    71433                          71433",
+    "TOTAL PSS:   154468            TOTAL RSS:   259245       TOTAL SWAP PSS:      273"
+  ]
+}
