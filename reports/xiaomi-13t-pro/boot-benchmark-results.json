@@ -1,0 +1,1143 @@
+{
+  "timestamp": "2026-12-13T21:54:25Z",
+  "runsPerConfig": 5,
+  "configs": {
+    "E4": {
+      "cold1HomeReadyMs": 18235.0,
+      "warmMedianHomeReadyMs": 13172.0,
+      "warmMeanHomeReadyMs": 13047.0,
+      "allMedianHomeReadyMs": 14532.0,
+      "runs": [
+        {
+          "config": "E4",
+          "run": 1,
+          "amStartMs": 516.0,
+          "killAllDurMs": 4,
+          "killToGpuHostUpMs": 994,
+          "gpuHostUpToIkernelMs": 106,
+          "gpuListeningWallMs": 516.0,
+          "panelLinkWallMs": 516.0,
+          "firstSfFrameWallMs": 7016.0,
+          "firstGpuDisplayWallMs": 516.0,
+          "homeReadyWallMs": 18235.0,
+          "appleLogoToHomeMs": 11219.0,
+          "memBefore": {
+            "MemFree": 942944,
+            "MemAvailable": 5644156,
+            "SwapTotal": 12582908,
+            "SwapFree": 9920596,
+            "SwapUsedKB": 2662312
+          },
+          "memMid": {
+            "MemFree": 77988,
+            "MemAvailable": 5454500,
+            "SwapTotal": 12582908,
+            "SwapFree": 9853432,
+            "gpuhost_rss": 432272,
+            "SwapUsedKB": 2729476
+          },
+          "memAfter": {
+            "MemFree": 115180,
+            "MemAvailable": 4771800,
+            "SwapTotal": 12582908,
+            "SwapFree": 9694320,
+            "gpuhost_rss": 630604,
+            "SwapUsedKB": 2888588
+          },
+          "cacheBefore": {
+            "mesaFiles": 8520,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8520,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 38 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27938 backboardd: 9 completions over a 1.6 s window, the GPU ran 20.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 49 ms, p99 49 ms, max 49 ms, mean 5 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 28874 cameracaptured: 8 completions over a 1.1 s window, the GPU ran 3.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27938 backboardd: 1 completions over a 3.1 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 9 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 9 ms",
+            "gpu-host: the display: 4 frames to the app in 3.84 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 51 threads"
+          ]
+        },
+        {
+          "config": "E4",
+          "run": 2,
+          "amStartMs": 641.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 891,
+          "gpuHostUpToIkernelMs": 107,
+          "gpuListeningWallMs": 641.0,
+          "panelLinkWallMs": 641.0,
+          "firstSfFrameWallMs": 5953.0,
+          "firstGpuDisplayWallMs": 641.0,
+          "homeReadyWallMs": 13172.0,
+          "appleLogoToHomeMs": 7219.0,
+          "memBefore": {
+            "MemFree": 1700416,
+            "MemAvailable": 6377656,
+            "SwapTotal": 12582908,
+            "SwapFree": 9655000,
+            "SwapUsedKB": 2927908
+          },
+          "memMid": {
+            "MemFree": 179492,
+            "MemAvailable": 5262984,
+            "SwapTotal": 12582908,
+            "SwapFree": 9678296,
+            "gpuhost_rss": 465296,
+            "SwapUsedKB": 2904612
+          },
+          "memAfter": {
+            "MemFree": 66196,
+            "MemAvailable": 4862672,
+            "SwapTotal": 12582908,
+            "SwapFree": 9400392,
+            "gpuhost_rss": 553876,
+            "SwapUsedKB": 3182516
+          },
+          "cacheBefore": {
+            "mesaFiles": 8520,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8520,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 5 of the 51 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30960 backboardd: 9 completions over a 1.2 s window, the GPU ran 16.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 12 ms, p99 12 ms, max 12 ms, mean 1 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 31683 cameracaptured: 7 completions over a 1.3 s window, the GPU ran 2.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30960 backboardd: 1 completions over a 1.8 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: the display: 4 frames to the app in 2.61 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 57 threads"
+          ]
+        },
+        {
+          "config": "E4",
+          "run": 3,
+          "amStartMs": 547.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 697,
+          "gpuHostUpToIkernelMs": 201,
+          "gpuListeningWallMs": 547.0,
+          "panelLinkWallMs": 547.0,
+          "firstSfFrameWallMs": 4406.0,
+          "firstGpuDisplayWallMs": 547.0,
+          "homeReadyWallMs": 11437.0,
+          "appleLogoToHomeMs": 7031.0,
+          "memBefore": {
+            "MemFree": 1487368,
+            "MemAvailable": 6431024,
+            "SwapTotal": 12582908,
+            "SwapFree": 9389436,
+            "SwapUsedKB": 3193472
+          },
+          "memMid": {
+            "MemFree": 108032,
+            "MemAvailable": 5175784,
+            "SwapTotal": 12582908,
+            "SwapFree": 9404540,
+            "gpuhost_rss": 468548,
+            "SwapUsedKB": 3178368
+          },
+          "memAfter": {
+            "MemFree": 131120,
+            "MemAvailable": 4822964,
+            "SwapTotal": 12582908,
+            "SwapFree": 9159896,
+            "gpuhost_rss": 561364,
+            "SwapUsedKB": 3423012
+          },
+          "cacheBefore": {
+            "mesaFiles": 8520,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8520,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 50 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 2655 backboardd: 9 completions over a 1.2 s window, the GPU ran 25.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 3895 cameracaptured: 7 completions over a 1.3 s window, the GPU ran 2.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 20 ms, p99 20 ms, max 20 ms, mean 2 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 2655 backboardd: 1 completions over a 2.0 s window, the GPU ran 6.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: the display: 4 frames to the app in 2.61 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 54 threads"
+          ]
+        },
+        {
+          "config": "E4",
+          "run": 4,
+          "amStartMs": 453.0,
+          "killAllDurMs": 5,
+          "killToGpuHostUpMs": 723,
+          "gpuHostUpToIkernelMs": 119,
+          "gpuListeningWallMs": 453.0,
+          "panelLinkWallMs": 453.0,
+          "firstSfFrameWallMs": 4203.0,
+          "firstGpuDisplayWallMs": 453.0,
+          "homeReadyWallMs": null,
+          "appleLogoToHomeMs": null,
+          "memBefore": {
+            "MemFree": 1625800,
+            "MemAvailable": 6416232,
+            "SwapTotal": 12582908,
+            "SwapFree": 9138428,
+            "SwapUsedKB": 3444480
+          },
+          "memMid": {
+            "MemFree": 581800,
+            "MemAvailable": 5303472,
+            "SwapTotal": 12582908,
+            "SwapFree": 9190396,
+            "gpuhost_rss": 464188,
+            "SwapUsedKB": 3392512
+          },
+          "memAfter": {
+            "MemFree": 104772,
+            "MemAvailable": 4254136,
+            "SwapTotal": 12582908,
+            "SwapFree": 9225324,
+            "gpuhost_rss": 893972,
+            "SwapUsedKB": 3357584
+          },
+          "cacheBefore": {
+            "mesaFiles": 8520,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8522,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 51 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 6994 backboardd: 9 completions over a 1.3 s window, the GPU ran 25.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 17 ms, p99 17 ms, max 17 ms, mean 2 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 7667 cameracaptured: 7 completions over a 1.2 s window, the GPU ran 3.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 7667 cameracaptured: 13 completions over a 1.1 s window, the GPU ran 5.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 7667 cameracaptured: 14 completions over a 1.1 s window, the GPU ran 6.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms",
+            "gpu-host: pipeline refused: client 7667 cameracaptured, render pipeline fragmentTransformYUV: status 1"
+          ]
+        },
+        {
+          "config": "E4",
+          "run": 5,
+          "amStartMs": 547.0,
+          "killAllDurMs": 4,
+          "killToGpuHostUpMs": 681,
+          "gpuHostUpToIkernelMs": 109,
+          "gpuListeningWallMs": 6188.0,
+          "panelLinkWallMs": 547.0,
+          "firstSfFrameWallMs": 6188.0,
+          "firstGpuDisplayWallMs": 6188.0,
+          "homeReadyWallMs": 14532.0,
+          "appleLogoToHomeMs": 8344.0,
+          "memBefore": {
+            "MemFree": 1711588,
+            "MemAvailable": 5995012,
+            "SwapTotal": 12582908,
+            "SwapFree": 9325676,
+            "SwapUsedKB": 3257232
+          },
+          "memMid": {
+            "MemFree": 306356,
+            "MemAvailable": 4788696,
+            "SwapTotal": 12582908,
+            "SwapFree": 9373804,
+            "gpuhost_rss": 506816,
+            "SwapUsedKB": 3209104
+          },
+          "memAfter": {
+            "MemFree": 67344,
+            "MemAvailable": 4252432,
+            "SwapTotal": 12582908,
+            "SwapFree": 9259908,
+            "gpuhost_rss": 815504,
+            "SwapUsedKB": 3323000
+          },
+          "cacheBefore": {
+            "mesaFiles": 8522,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8522,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 5 of the 53 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 11318 backboardd: 9 completions over a 1.7 s window, the GPU ran 24.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms",
+            "gpu-host: the display: 3 frames to the app in 1.23 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: 3 frames in 1.22 s took 16.0 ms from swap to picture at the median (longest 45.3) against 6.25 ms; 5 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 11962 cameracaptured: 7 completions over a 1.3 s window, the GPU ran 3.0 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 11962 cameracaptured: 11 completions over a 1.0 s window, the GPU ran 4.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms"
+          ]
+        }
+      ]
+    },
+    "P3": {
+      "cold1HomeReadyMs": 14250.0,
+      "warmMedianHomeReadyMs": 11797.0,
+      "warmMeanHomeReadyMs": 11754.2,
+      "allMedianHomeReadyMs": 11797.0,
+      "runs": [
+        {
+          "config": "P3",
+          "run": 1,
+          "amStartMs": 563.0,
+          "killAllDurMs": 6,
+          "killToGpuHostUpMs": 761,
+          "gpuHostUpToIkernelMs": 114,
+          "gpuListeningWallMs": 563.0,
+          "panelLinkWallMs": 563.0,
+          "firstSfFrameWallMs": 4907.0,
+          "firstGpuDisplayWallMs": 563.0,
+          "homeReadyWallMs": 14250.0,
+          "appleLogoToHomeMs": 9343.0,
+          "memBefore": {
+            "MemFree": 1864788,
+            "MemAvailable": 6088936,
+            "SwapTotal": 12582908,
+            "SwapFree": 9248100,
+            "SwapUsedKB": 3334808
+          },
+          "memMid": {
+            "MemFree": 644024,
+            "MemAvailable": 4990932,
+            "SwapTotal": 12582908,
+            "SwapFree": 9268836,
+            "gpuhost_rss": 468152,
+            "SwapUsedKB": 3314072
+          },
+          "memAfter": {
+            "MemFree": 79696,
+            "MemAvailable": 4510308,
+            "SwapTotal": 12582908,
+            "SwapFree": 9264808,
+            "gpuhost_rss": 648180,
+            "SwapUsedKB": 3318100
+          },
+          "cacheBefore": {
+            "mesaFiles": 8522,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8522,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 5 of the 48 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13876 backboardd: 9 completions over a 1.7 s window, the GPU ran 24.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 1 ms",
+            "gpu-host: the frame hint: 3 frames in 1.14 s took 17.8 ms from swap to picture at the median (longest 50.7) against 6.25 ms; 5 threads",
+            "gpu-host: the display: 3 frames to the app in 1.17 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 14678 cameracaptured: 7 completions over a 1.0 s window, the GPU ran 3.0 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 14678 cameracaptured: 9 completions over a 1.0 s window, the GPU ran 4.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 2 ms"
+          ]
+        },
+        {
+          "config": "P3",
+          "run": 2,
+          "amStartMs": 547.0,
+          "killAllDurMs": 7,
+          "killToGpuHostUpMs": 691,
+          "gpuHostUpToIkernelMs": 107,
+          "gpuListeningWallMs": 547.0,
+          "panelLinkWallMs": 547.0,
+          "firstSfFrameWallMs": 4672.0,
+          "firstGpuDisplayWallMs": 547.0,
+          "homeReadyWallMs": 13641.0,
+          "appleLogoToHomeMs": 8969.0,
+          "memBefore": {
+            "MemFree": 1844852,
+            "MemAvailable": 6287292,
+            "SwapTotal": 12582908,
+            "SwapFree": 9259196,
+            "SwapUsedKB": 3323712
+          },
+          "memMid": {
+            "MemFree": 856628,
+            "MemAvailable": 5248164,
+            "SwapTotal": 12582908,
+            "SwapFree": 9280956,
+            "gpuhost_rss": 466492,
+            "SwapUsedKB": 3301952
+          },
+          "memAfter": {
+            "MemFree": 100940,
+            "MemAvailable": 4525896,
+            "SwapTotal": 12582908,
+            "SwapFree": 9241620,
+            "gpuhost_rss": 767884,
+            "SwapUsedKB": 3341288
+          },
+          "cacheBefore": {
+            "mesaFiles": 8522,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 52 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 17018 backboardd: 9 completions over a 1.3 s window, the GPU ran 25.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 12 ms, p99 12 ms, max 12 ms, mean 1 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 17741 cameracaptured: 7 completions over a 1.1 s window, the GPU ran 2.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 17741 cameracaptured: 10 completions over a 1.0 s window, the GPU ran 4.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 17018 backboardd: 1 completions over a 1.9 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: the display: 4 frames to the app in 2.77 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)"
+          ]
+        },
+        {
+          "config": "P3",
+          "run": 3,
+          "amStartMs": 454.0,
+          "killAllDurMs": 5,
+          "killToGpuHostUpMs": 675,
+          "gpuHostUpToIkernelMs": 109,
+          "gpuListeningWallMs": 454.0,
+          "panelLinkWallMs": 454.0,
+          "firstSfFrameWallMs": 3860.0,
+          "firstGpuDisplayWallMs": 454.0,
+          "homeReadyWallMs": 10704.0,
+          "appleLogoToHomeMs": 6844.0,
+          "memBefore": {
+            "MemFree": 1947752,
+            "MemAvailable": 6312092,
+            "SwapTotal": 12582908,
+            "SwapFree": 9247252,
+            "SwapUsedKB": 3335656
+          },
+          "memMid": {
+            "MemFree": 1002020,
+            "MemAvailable": 5284864,
+            "SwapTotal": 12582908,
+            "SwapFree": 9249556,
+            "gpuhost_rss": 465244,
+            "SwapUsedKB": 3333352
+          },
+          "memAfter": {
+            "MemFree": 303416,
+            "MemAvailable": 4724300,
+            "SwapTotal": 12582908,
+            "SwapFree": 9256212,
+            "gpuhost_rss": 515752,
+            "SwapUsedKB": 3326696
+          },
+          "cacheBefore": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 5 of the 51 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 19548 backboardd: 9 completions over a 1.2 s window, the GPU ran 27.0 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 15 ms, p99 15 ms, max 15 ms, mean 2 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 20444 cameracaptured: 7 completions over a 1.4 s window, the GPU ran 4.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 19548 backboardd: 1 completions over a 2.1 s window, the GPU ran 6.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: the display: 4 frames to the app in 2.86 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 58 threads"
+          ]
+        },
+        {
+          "config": "P3",
+          "run": 4,
+          "amStartMs": 516.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 695,
+          "gpuHostUpToIkernelMs": 112,
+          "gpuListeningWallMs": 516.0,
+          "panelLinkWallMs": 516.0,
+          "firstSfFrameWallMs": 3969.0,
+          "firstGpuDisplayWallMs": 516.0,
+          "homeReadyWallMs": 10875.0,
+          "appleLogoToHomeMs": 6906.0,
+          "memBefore": {
+            "MemFree": 1840856,
+            "MemAvailable": 6256676,
+            "SwapTotal": 12582908,
+            "SwapFree": 9261588,
+            "SwapUsedKB": 3321320
+          },
+          "memMid": {
+            "MemFree": 960756,
+            "MemAvailable": 5252008,
+            "SwapTotal": 12582908,
+            "SwapFree": 9264916,
+            "gpuhost_rss": 469900,
+            "SwapUsedKB": 3317992
+          },
+          "memAfter": {
+            "MemFree": 252192,
+            "MemAvailable": 4681200,
+            "SwapTotal": 12582908,
+            "SwapFree": 9266452,
+            "gpuhost_rss": 516520,
+            "SwapUsedKB": 3316456
+          },
+          "cacheBefore": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 5 of the 51 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 22492 backboardd: 9 completions over a 1.1 s window, the GPU ran 27.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23197 cameracaptured: 7 completions over a 1.6 s window, the GPU ran 2.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 22492 backboardd: 1 completions over a 2.0 s window, the GPU ran 6.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: the display: 4 frames to the app in 2.73 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 58 threads"
+          ]
+        },
+        {
+          "config": "P3",
+          "run": 5,
+          "amStartMs": 438.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 706,
+          "gpuHostUpToIkernelMs": 107,
+          "gpuListeningWallMs": 438.0,
+          "panelLinkWallMs": 438.0,
+          "firstSfFrameWallMs": 4344.0,
+          "firstGpuDisplayWallMs": 438.0,
+          "homeReadyWallMs": 11797.0,
+          "appleLogoToHomeMs": 7453.0,
+          "memBefore": {
+            "MemFree": 1836184,
+            "MemAvailable": 6302484,
+            "SwapTotal": 12582908,
+            "SwapFree": 9270036,
+            "SwapUsedKB": 3312872
+          },
+          "memMid": {
+            "MemFree": 923464,
+            "MemAvailable": 5283956,
+            "SwapTotal": 12582908,
+            "SwapFree": 9270804,
+            "gpuhost_rss": 464524,
+            "SwapUsedKB": 3312104
+          },
+          "memAfter": {
+            "MemFree": 222704,
+            "MemAvailable": 4687728,
+            "SwapTotal": 12582908,
+            "SwapFree": 9273876,
+            "gpuhost_rss": 554284,
+            "SwapUsedKB": 3309032
+          },
+          "cacheBefore": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 50 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 25252 backboardd: 9 completions over a 1.2 s window, the GPU ran 25.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26067 cameracaptured: 7 completions over a 1.4 s window, the GPU ran 3.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 12 ms, p99 12 ms, max 12 ms, mean 2 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 25252 backboardd: 1 completions over a 1.8 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 1 ms",
+            "gpu-host: the display: 4 frames to the app in 2.57 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 55 threads"
+          ]
+        }
+      ]
+    },
+    "P4": {
+      "cold1HomeReadyMs": 11796.0,
+      "warmMedianHomeReadyMs": 13656.0,
+      "warmMeanHomeReadyMs": 14213.3,
+      "allMedianHomeReadyMs": 13656.0,
+      "runs": [
+        {
+          "config": "P4",
+          "run": 1,
+          "amStartMs": 531.0,
+          "killAllDurMs": 5,
+          "killToGpuHostUpMs": 697,
+          "gpuHostUpToIkernelMs": 115,
+          "gpuListeningWallMs": 531.0,
+          "panelLinkWallMs": 531.0,
+          "firstSfFrameWallMs": 4562.0,
+          "firstGpuDisplayWallMs": 531.0,
+          "homeReadyWallMs": 11796.0,
+          "appleLogoToHomeMs": 7234.0,
+          "memBefore": {
+            "MemFree": 1798436,
+            "MemAvailable": 6283372,
+            "SwapTotal": 12582908,
+            "SwapFree": 9274644,
+            "SwapUsedKB": 3308264
+          },
+          "memMid": {
+            "MemFree": 809560,
+            "MemAvailable": 5231616,
+            "SwapTotal": 12582908,
+            "SwapFree": 9290004,
+            "gpuhost_rss": 465980,
+            "SwapUsedKB": 3292904
+          },
+          "memAfter": {
+            "MemFree": 148800,
+            "MemAvailable": 4693640,
+            "SwapTotal": 12582908,
+            "SwapFree": 9277872,
+            "gpuhost_rss": 553156,
+            "SwapUsedKB": 3305036
+          },
+          "cacheBefore": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 49 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27896 backboardd: 9 completions over a 1.2 s window, the GPU ran 23.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 1 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 28519 cameracaptured: 7 completions over a 1.6 s window, the GPU ran 2.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 21 ms, p99 21 ms, max 21 ms, mean 3 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27896 backboardd: 1 completions over a 1.9 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: the display: 4 frames to the app in 2.58 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 55 threads"
+          ]
+        },
+        {
+          "config": "P4",
+          "run": 2,
+          "amStartMs": 516.0,
+          "killAllDurMs": 4,
+          "killToGpuHostUpMs": 705,
+          "gpuHostUpToIkernelMs": 109,
+          "gpuListeningWallMs": 516.0,
+          "panelLinkWallMs": 516.0,
+          "firstSfFrameWallMs": 4532.0,
+          "firstGpuDisplayWallMs": 516.0,
+          "homeReadyWallMs": 12375.0,
+          "appleLogoToHomeMs": 7843.0,
+          "memBefore": {
+            "MemFree": 1716172,
+            "MemAvailable": 6288200,
+            "SwapTotal": 12582908,
+            "SwapFree": 9279920,
+            "SwapUsedKB": 3302988
+          },
+          "memMid": {
+            "MemFree": 721816,
+            "MemAvailable": 5233216,
+            "SwapTotal": 12582908,
+            "SwapFree": 9282992,
+            "gpuhost_rss": 468300,
+            "SwapUsedKB": 3299916
+          },
+          "memAfter": {
+            "MemFree": 96296,
+            "MemAvailable": 4683464,
+            "SwapTotal": 12582908,
+            "SwapFree": 9288112,
+            "gpuhost_rss": 557876,
+            "SwapUsedKB": 3294796
+          },
+          "cacheBefore": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 51 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30302 backboardd: 9 completions over a 1.2 s window, the GPU ran 22.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 12 ms, p99 12 ms, max 12 ms, mean 1 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30987 cameracaptured: 7 completions over a 1.6 s window, the GPU ran 2.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30302 backboardd: 1 completions over a 2.1 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 6 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 6 ms",
+            "gpu-host: the display: 4 frames to the app in 2.67 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 57 threads"
+          ]
+        },
+        {
+          "config": "P4",
+          "run": 3,
+          "amStartMs": 500.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 694,
+          "gpuHostUpToIkernelMs": 109,
+          "gpuListeningWallMs": 500.0,
+          "panelLinkWallMs": 500.0,
+          "firstSfFrameWallMs": 6313.0,
+          "firstGpuDisplayWallMs": 500.0,
+          "homeReadyWallMs": 16609.0,
+          "appleLogoToHomeMs": 10296.0,
+          "memBefore": {
+            "MemFree": 1557396,
+            "MemAvailable": 6216492,
+            "SwapTotal": 12582908,
+            "SwapFree": 9309872,
+            "SwapUsedKB": 3273036
+          },
+          "memMid": {
+            "MemFree": 346148,
+            "MemAvailable": 5086660,
+            "SwapTotal": 12582908,
+            "SwapFree": 9332400,
+            "gpuhost_rss": 507388,
+            "SwapUsedKB": 3250508
+          },
+          "memAfter": {
+            "MemFree": 121080,
+            "MemAvailable": 4551952,
+            "SwapTotal": 12582908,
+            "SwapFree": 9301096,
+            "gpuhost_rss": 661780,
+            "SwapUsedKB": 3281812
+          },
+          "cacheBefore": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 54 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 2953 cameracaptured: 7 completions over a 1.1 s window, the GPU ran 2.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 371 backboardd: 9 completions over a 1.7 s window, the GPU ran 21.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 26 ms, p99 26 ms, max 26 ms, mean 3 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 2953 cameracaptured: 6 completions over a 1.0 s window, the GPU ran 2.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 2953 cameracaptured: 11 completions over a 1.0 s window, the GPU ran 4.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 371 backboardd: 1 completions over a 2.1 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms"
+          ]
+        },
+        {
+          "config": "P4",
+          "run": 4,
+          "amStartMs": 485.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 694,
+          "gpuHostUpToIkernelMs": 107,
+          "gpuListeningWallMs": 485.0,
+          "panelLinkWallMs": 485.0,
+          "firstSfFrameWallMs": 4813.0,
+          "firstGpuDisplayWallMs": 485.0,
+          "homeReadyWallMs": null,
+          "appleLogoToHomeMs": null,
+          "memBefore": {
+            "MemFree": 1862620,
+            "MemAvailable": 6215036,
+            "SwapTotal": 12582908,
+            "SwapFree": 9300260,
+            "SwapUsedKB": 3282648
+          },
+          "memMid": {
+            "MemFree": 917508,
+            "MemAvailable": 5190000,
+            "SwapTotal": 12582908,
+            "SwapFree": 9307684,
+            "gpuhost_rss": 468144,
+            "SwapUsedKB": 3275224
+          },
+          "memAfter": {
+            "MemFree": 78412,
+            "MemAvailable": 4307972,
+            "SwapTotal": 12582908,
+            "SwapFree": 9292156,
+            "gpuhost_rss": 969064,
+            "SwapUsedKB": 3290752
+          },
+          "cacheBefore": {
+            "mesaFiles": 8524,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 52 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 5999 backboardd: 9 completions over a 1.4 s window, the GPU ran 26.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 29 ms, p99 29 ms, max 29 ms, mean 3 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 6870 cameracaptured: 7 completions over a 1.5 s window, the GPU ran 3.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 19 ms, p99 19 ms, max 19 ms, mean 3 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 6870 cameracaptured: 13 completions over a 1.0 s window, the GPU ran 5.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 6870 cameracaptured: 8 completions over a 1.0 s window, the GPU ran 3.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms",
+            "gpu-host: pipeline refused: client 6870 cameracaptured, render pipeline fragmentTransformYUV: status 1"
+          ]
+        },
+        {
+          "config": "P4",
+          "run": 5,
+          "amStartMs": 484.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 702,
+          "gpuHostUpToIkernelMs": 117,
+          "gpuListeningWallMs": 5328.0,
+          "panelLinkWallMs": 484.0,
+          "firstSfFrameWallMs": 5328.0,
+          "firstGpuDisplayWallMs": 5328.0,
+          "homeReadyWallMs": 13656.0,
+          "appleLogoToHomeMs": 8328.0,
+          "memBefore": {
+            "MemFree": 1423308,
+            "MemAvailable": 5989492,
+            "SwapTotal": 12582908,
+            "SwapFree": 9334652,
+            "SwapUsedKB": 3248256
+          },
+          "memMid": {
+            "MemFree": 95036,
+            "MemAvailable": 4894880,
+            "SwapTotal": 12582908,
+            "SwapFree": 9347708,
+            "gpuhost_rss": 468236,
+            "SwapUsedKB": 3235200
+          },
+          "memAfter": {
+            "MemFree": 83448,
+            "MemAvailable": 4970936,
+            "SwapTotal": 12582908,
+            "SwapFree": 9239992,
+            "gpuhost_rss": 550144,
+            "SwapUsedKB": 3342916
+          },
+          "cacheBefore": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 43 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 10817 backboardd: 9 completions over a 1.9 s window, the GPU ran 25.3 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 15 ms, p99 15 ms, max 15 ms, mean 2 ms",
+            "gpu-host: the display: 3 frames to the app in 1.23 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: 3 frames in 1.23 s took 11.7 ms from swap to picture at the median (longest 60.9) against 6.25 ms; 32 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 11617 cameracaptured: 7 completions over a 1.2 s window, the GPU ran 3.0 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 13 ms, p99 13 ms, max 13 ms, mean 3 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 10817 backboardd: 1 completions over a 2.2 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms"
+          ]
+        }
+      ]
+    },
+    "P6": {
+      "cold1HomeReadyMs": 14406.0,
+      "warmMedianHomeReadyMs": 11500.0,
+      "warmMeanHomeReadyMs": 11613.2,
+      "allMedianHomeReadyMs": 11500.0,
+      "runs": [
+        {
+          "config": "P6",
+          "run": 1,
+          "amStartMs": 485.0,
+          "killAllDurMs": 7,
+          "killToGpuHostUpMs": 716,
+          "gpuHostUpToIkernelMs": 108,
+          "gpuListeningWallMs": 485.0,
+          "panelLinkWallMs": 485.0,
+          "firstSfFrameWallMs": 4906.0,
+          "firstGpuDisplayWallMs": 485.0,
+          "homeReadyWallMs": 14406.0,
+          "appleLogoToHomeMs": 9500.0,
+          "memBefore": {
+            "MemFree": 1639252,
+            "MemAvailable": 6501916,
+            "SwapTotal": 12582908,
+            "SwapFree": 9296772,
+            "SwapUsedKB": 3286136
+          },
+          "memMid": {
+            "MemFree": 531936,
+            "MemAvailable": 5340812,
+            "SwapTotal": 12582908,
+            "SwapFree": 9303172,
+            "gpuhost_rss": 558492,
+            "SwapUsedKB": 3279736
+          },
+          "memAfter": {
+            "MemFree": 75772,
+            "MemAvailable": 4809520,
+            "SwapTotal": 12582908,
+            "SwapFree": 9288704,
+            "gpuhost_rss": 652484,
+            "SwapUsedKB": 3294204
+          },
+          "cacheBefore": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 52 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13392 backboardd: 9 completions over a 1.5 s window, the GPU ran 24.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 47 ms, p99 47 ms, max 47 ms, mean 5 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 14015 cameracaptured: 7 completions over a 1.3 s window, the GPU ran 3.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 14015 cameracaptured: 10 completions over a 1.0 s window, the GPU ran 4.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13392 backboardd: 1 completions over a 2.0 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 5 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 5 ms",
+            "gpu-host: the display: 4 frames to the app in 2.93 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)"
+          ]
+        },
+        {
+          "config": "P6",
+          "run": 2,
+          "amStartMs": 532.0,
+          "killAllDurMs": 2,
+          "killToGpuHostUpMs": 699,
+          "gpuHostUpToIkernelMs": 109,
+          "gpuListeningWallMs": 532.0,
+          "panelLinkWallMs": 532.0,
+          "firstSfFrameWallMs": 4516.0,
+          "firstGpuDisplayWallMs": 532.0,
+          "homeReadyWallMs": 11422.0,
+          "appleLogoToHomeMs": 6906.0,
+          "memBefore": {
+            "MemFree": 1759192,
+            "MemAvailable": 6496788,
+            "SwapTotal": 12582908,
+            "SwapFree": 9297444,
+            "SwapUsedKB": 3285464
+          },
+          "memMid": {
+            "MemFree": 673952,
+            "MemAvailable": 5403356,
+            "SwapTotal": 12582908,
+            "SwapFree": 9301284,
+            "gpuhost_rss": 483140,
+            "SwapUsedKB": 3281624
+          },
+          "memAfter": {
+            "MemFree": 116960,
+            "MemAvailable": 4942284,
+            "SwapTotal": 12582908,
+            "SwapFree": 9273148,
+            "gpuhost_rss": 528604,
+            "SwapUsedKB": 3309760
+          },
+          "cacheBefore": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 5 of the 51 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 15993 backboardd: 9 completions over a 1.2 s window, the GPU ran 24.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 16710 cameracaptured: 7 completions over a 1.4 s window, the GPU ran 3.4 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 1 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 15993 backboardd: 1 completions over a 1.9 s window, the GPU ran 6.7 ms of them, each seen this long after the GPU ended it: p50 5 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 5 ms",
+            "gpu-host: the display: 4 frames to the app in 2.60 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 55 threads"
+          ]
+        },
+        {
+          "config": "P6",
+          "run": 3,
+          "amStartMs": 453.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 667,
+          "gpuHostUpToIkernelMs": 116,
+          "gpuListeningWallMs": 453.0,
+          "panelLinkWallMs": 453.0,
+          "firstSfFrameWallMs": 4390.0,
+          "firstGpuDisplayWallMs": 453.0,
+          "homeReadyWallMs": 11250.0,
+          "appleLogoToHomeMs": 6860.0,
+          "memBefore": {
+            "MemFree": 1681724,
+            "MemAvailable": 6532800,
+            "SwapTotal": 12582908,
+            "SwapFree": 9282108,
+            "SwapUsedKB": 3300800
+          },
+          "memMid": {
+            "MemFree": 721152,
+            "MemAvailable": 5442896,
+            "SwapTotal": 12582908,
+            "SwapFree": 9301052,
+            "gpuhost_rss": 483888,
+            "SwapUsedKB": 3281856
+          },
+          "memAfter": {
+            "MemFree": 135044,
+            "MemAvailable": 4940624,
+            "SwapTotal": 12582908,
+            "SwapFree": 9307708,
+            "gpuhost_rss": 551068,
+            "SwapUsedKB": 3275200
+          },
+          "cacheBefore": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the display: no copy of surface 2's present after 50 ms (1 so far)",
+            "gpu-host: the frame hint: the session takes 32 of the 52 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 18634 backboardd: 9 completions over a 1.2 s window, the GPU ran 19.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 19265 cameracaptured: 7 completions over a 1.6 s window, the GPU ran 5.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 18634 backboardd: 1 completions over a 1.9 s window, the GPU ran 6.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: the display: 4 frames to the app in 2.62 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)"
+          ]
+        },
+        {
+          "config": "P6",
+          "run": 4,
+          "amStartMs": 500.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 732,
+          "gpuHostUpToIkernelMs": 107,
+          "gpuListeningWallMs": 500.0,
+          "panelLinkWallMs": 500.0,
+          "firstSfFrameWallMs": 4063.0,
+          "firstGpuDisplayWallMs": 500.0,
+          "homeReadyWallMs": 11500.0,
+          "appleLogoToHomeMs": 7437.0,
+          "memBefore": {
+            "MemFree": 1696568,
+            "MemAvailable": 6483504,
+            "SwapTotal": 12582908,
+            "SwapFree": 9308220,
+            "SwapUsedKB": 3274688
+          },
+          "memMid": {
+            "MemFree": 751560,
+            "MemAvailable": 5423748,
+            "SwapTotal": 12582908,
+            "SwapFree": 9314108,
+            "gpuhost_rss": 479328,
+            "SwapUsedKB": 3268800
+          },
+          "memAfter": {
+            "MemFree": 126800,
+            "MemAvailable": 4864868,
+            "SwapTotal": 12582908,
+            "SwapFree": 9319740,
+            "gpuhost_rss": 582800,
+            "SwapUsedKB": 3263168
+          },
+          "cacheBefore": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 5 of the 50 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 21478 backboardd: 9 completions over a 1.4 s window, the GPU ran 25.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 1 ms",
+            "gpu-host: the display: 3 frames to the app in 1.05 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: 3 frames in 1.03 s took 18.0 ms from swap to picture at the median (longest 28.0) against 6.25 ms; 5 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 22101 cameracaptured: 7 completions over a 1.4 s window, the GPU ran 2.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 21478 backboardd: 1 completions over a 1.8 s window, the GPU ran 6.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms"
+          ]
+        },
+        {
+          "config": "P6",
+          "run": 5,
+          "amStartMs": 500.0,
+          "killAllDurMs": 3,
+          "killToGpuHostUpMs": 675,
+          "gpuHostUpToIkernelMs": 108,
+          "gpuListeningWallMs": 500.0,
+          "panelLinkWallMs": 500.0,
+          "firstSfFrameWallMs": 4515.0,
+          "firstGpuDisplayWallMs": 500.0,
+          "homeReadyWallMs": 12281.0,
+          "appleLogoToHomeMs": 7766.0,
+          "memBefore": {
+            "MemFree": 1718896,
+            "MemAvailable": 6450920,
+            "SwapTotal": 12582908,
+            "SwapFree": 9319740,
+            "SwapUsedKB": 3263168
+          },
+          "memMid": {
+            "MemFree": 722560,
+            "MemAvailable": 5394172,
+            "SwapTotal": 12582908,
+            "SwapFree": 9324584,
+            "gpuhost_rss": 483096,
+            "SwapUsedKB": 3258324
+          },
+          "memAfter": {
+            "MemFree": 67840,
+            "MemAvailable": 4992756,
+            "SwapTotal": 12582908,
+            "SwapFree": 9167776,
+            "gpuhost_rss": 565020,
+            "SwapUsedKB": 3415132
+          },
+          "cacheBefore": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "cacheAfter": {
+            "mesaFiles": 8526,
+            "pipelineCaches": {}
+          },
+          "gpuLogBootSample": [
+            "reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)",
+            "gpu-host: the display: the app shows it",
+            "gpu-host: the frame hint: the session takes 32 of the 51 threads",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 24176 backboardd: 9 completions over a 1.3 s window, the GPU ran 25.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 18 ms, p99 18 ms, max 18 ms, mean 3 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 24938 cameracaptured: 7 completions over a 1.6 s window, the GPU ran 3.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms",
+            "gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 24176 backboardd: 1 completions over a 1.8 s window, the GPU ran 6.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms",
+            "gpu-host: the display: 4 frames to the app in 2.53 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)",
+            "gpu-host: the frame hint: the session takes 32 of the 56 threads"
+          ]
+        }
+      ]
+    }
+  },
+  "reconnectTest": {
+    "reopenMs": 203.0,
+    "unnecessarilyRebooted": false,
+    "logcatLines": []
+  }
+}
