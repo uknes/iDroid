@@ -1,0 +1,35 @@
+12-13 15:02:11.921 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.930 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.930 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.938 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.938 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.947 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.947 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.956 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.956 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.964 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.964 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.973 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.973 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.981 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.981 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.990 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.990 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:11.998 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:11.998 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:12.007 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:12.007 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:12.015 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:12.015 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:12.024 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:12.024 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:12.032 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:12.032 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:12.041 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:12.041 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:12.049 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:12.049 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:12.057 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:12.058 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293
+12-13 15:02:12.066 27370 27406 E MESA    : u_gralloc_get_buffer_basic_info failed
+12-13 15:02:12.066 27370 27406 D vulkan  : vkCreateImage w/ native buffer failed: 3294895293

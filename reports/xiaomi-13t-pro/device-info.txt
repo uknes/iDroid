@@ -1,0 +1,19 @@
+23078PND5G
+MT6985
+Xiaomi/corot_eea/corot:16/BP2A.250605.031.A3/OS3.0.306.0.WMLEUXM:user/release-keys
+16
+Linux localhost 5.15.180-android13-8-00021-g46a5565a0982-ab13743836 #1 SMP PREEMPT Mon Jul 7 16:28:30 UTC 2025 aarch64 Toybox
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/dm-59 463G 390G   73G  85% /data/user/0
+MemTotal:       11616040 kB
+MemFree:          172620 kB
+MemAvailable:    4056552 kB
+Enforcing
+crw-rw-rw- 1 system graphics u:object_r:gpu_device:s0  10, 113 2026-12-12 21:14 /dev/mali0
+    versionCode=310 minSdk=26 targetSdk=33
+    versionName=0.6
+Thermal Status: 0
+DeviceTree.d27ap.im4p
+  level: 63
+  temperature: 388
+Thermal Status: 0

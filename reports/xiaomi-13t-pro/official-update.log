@@ -1,0 +1,9 @@
+Before: versionCode=310 minSdk=26 targetSdk=33 versionName=0.6
+After: versionCode=426 minSdk=26 targetSdk=33 versionName=0.7.1
+Official APK SHA-256: 3efc60c073416c7b2c94468dd976b61822ce7494e96ad98542eaa8526798588c
+Matching signing certificate SHA-256: dbd0325a75485abfb049b96ae0d2526fc65a968a73f1deec6d1bc7631d055a79
+adb install -r succeeded. Firmware device tree and launchd hashes match before and after.
+Firmware marker hashes:
+e75162341260700c70a698f60e00bb19a9b98194d8431d6f19cd0071918e79c6  files/firmware/DeviceTree.d27ap.im4p
+0776cff26027264644dbf7a36049e8bc9c10fa296a787d1c62f174ccccaf40d3  files/root/sbin/launchd
+Guest disk entries: disk0s1

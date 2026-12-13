@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#version 460
+#extension GL_EXT_buffer_reference : require
+#extension GL_EXT_shader_explicit_arithmetic_types_int64 : require
+
+layout(local_size_x = 1) in;
+layout(buffer_reference, std430, buffer_reference_align = 8) buffer Words {
+    uint64_t value;
+};
+layout(push_constant, std430) uniform Inputs {
+    uint64_t base;
+    uint64_t offset;
+    uint64_t addend;
+} inputs;
+
+void main() {
+    Words target = Words(inputs.base + inputs.offset);
+    target.value = ((target.value + inputs.addend) << 5) ^ uint64_t(0x0123456789abcdeful);
+}

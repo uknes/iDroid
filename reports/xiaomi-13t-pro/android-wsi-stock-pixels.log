@@ -1,0 +1,32 @@
+Exit status: 0
+vkCreateInstance(&instance_info, NULL, &instance): 0
+vkEnumeratePhysicalDevices(instance, &count, &physical): 0
+Driver ID 9, v1.r38p1-01eac0.c1a71ccca2acf211eb87c5db5322f569
+AImageReader_newWithUsage(1170, 2532, AIMAGE_FORMAT_RGBA_8888, usage, 8, &reader): 0
+AImageReader_getWindow(reader, &window): 0
+vkCreateAndroidSurfaceKHR(instance, &surface_info, NULL, &surface): 0
+vkGetPhysicalDeviceSurfaceSupportKHR(physical, family, surface, &present): 0
+vkCreateDevice(physical, &device_info, NULL, &device): 0
+vkGetPhysicalDeviceSurfaceCapabilitiesKHR(physical, surface, &caps): 0
+Surface image usage bits: 0x9f, 1170x2532
+vkGetPhysicalDeviceSurfaceFormatsKHR(physical, surface, &format_count, NULL): 0
+vkGetPhysicalDeviceSurfaceFormatsKHR(physical, surface, &format_count, formats): 0
+vkCreateSwapchainKHR(device, &chain_info, NULL, &chain): 0
+vkGetSwapchainImagesKHR(device, chain, &count, NULL): 0
+vkGetSwapchainImagesKHR(device, chain, &count, images): 0
+vkCreateSemaphore(device, &semaphore_info, NULL, &available): 0
+vkCreateSemaphore(device, &semaphore_info, NULL, &ready): 0
+vkAcquireNextImageKHR(device, chain, UINT64_C(3000000000), available, VK_NULL_HANDLE, &index): 0
+vkCreateCommandPool(device, &pool_info, NULL, &pool): 0
+vkAllocateCommandBuffers(device, &allocate, &command): 0
+vkBeginCommandBuffer(command, &begin): 0
+vkEndCommandBuffer(command): 0
+vkQueueSubmit(queue, 1, &submit, VK_NULL_HANDLE): 0
+vkQueuePresentKHR(queue, &present): 0
+AImageReader_acquireNextImage: 0
+AImage_getHardwareBuffer(received, &buffer): 0
+Received Android hardware buffer: 1170x2532 format 1
+Android GLES sample 0: RGBA (255,64,128,255), GL error 0x0, pass
+Android GLES sample 1: RGBA (255,64,128,255), GL error 0x0, pass
+Android GLES sample 2: RGBA (255,64,128,255), GL error 0x0, pass
+vkDeviceWaitIdle(device): 0

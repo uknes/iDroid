@@ -1,0 +1,19 @@
+Exit status: 1
+libidroid_vulkan: the driver [iDroid isolated directory]/libvulkan_panfrost.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+libidroid_vulkan: device Mali-G715-Immortalis MC11, driver panvk (id 20)
+vkCreateInstance(&instance_info, NULL, &instance): 0
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+vkEnumeratePhysicalDevices(instance, &count, &physical): 0
+Driver ID 20, Mesa 26.3.0-devel (git-795ca7ff3e, p0175, 2026-10-31)
+Reader usage bits: 0x100
+AImageReader_newWithUsage(1170, 2532, AIMAGE_FORMAT_RGBA_8888, usage, 8, &reader): 0
+AImageReader_getWindow(reader, &window): 0
+vkCreateAndroidSurfaceKHR(instance, &surface_info, NULL, &surface): 0
+vkGetPhysicalDeviceSurfaceSupportKHR(physical, family, surface, &present): 0
+vkCreateDevice(physical, &device_info, NULL, &device): 0
+vkGetPhysicalDeviceSurfaceCapabilitiesKHR(physical, surface, &caps): 0
+Surface image usage bits: 0x9f, 1170x2532
+vkGetPhysicalDeviceSurfaceFormatsKHR(physical, surface, &format_count, NULL): 0
+vkGetPhysicalDeviceSurfaceFormatsKHR(physical, surface, &format_count, formats): 0
+vkCreateSwapchainKHR(device, &chain_info, NULL, &chain): -1000072003

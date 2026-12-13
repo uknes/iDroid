@@ -1,0 +1,180 @@
+gpu-host: Vulkan through the driver in [iDroid data]/files/dev/xiaomi-final-panvk-1797175190341877100/
+libidroid_vulkan: the driver [iDroid data]/files/dev/xiaomi-final-panvk-1797175190341877100/libvulkan_panfrost.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+gpu-host: the GPU: 18680 backboardd: 9 command buffers in 1.76 s, 19.0 ms of the GPU's time (longest 5.7); posted 7 (3 KiB): 2 render passes, 6 draws, 5 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 3 frames to the app in 1.04 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 1 frames to the app in 1.92 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: pipeline refused: client 19371 cameracaptured, render pipeline fragmentTransformYUV: status 1
+gpu-host: pipeline refused: client 19371 cameracaptured, compute pipeline StyleEngine::Apply: status 1
+gpu-host: pipeline refused: client 19371 cameracaptured, compute pipeline H13FastBayerProc::generateImbMapPerThreadgroup: status 1
+gpu-host: the GPU: 18680 backboardd: 2 command buffers in 8.81 s, 13.8 ms of the GPU's time (longest 8.0); posted 4 (5 KiB): 4 render passes, 21 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 1 frames to the app in 8.82 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 51 command buffers in 1.01 s, 174.7 ms of the GPU's time (longest 11.6); posted 49 (31 KiB): 18 render passes, 104 draws, 31 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 20 frames to the app in 1.24 s (20 presents asked, 20 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 18 command buffers in 1.08 s, 97.0 ms of the GPU's time (longest 25.8); posted 18 (103 KiB): 40 render passes, 575 draws, 5 blit and 2 compute encoders, 2 dispatches
+gpu-host: the display: 12 frames to the app in 1.09 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 14 command buffers in 1.10 s, 50.0 ms of the GPU's time (longest 19.8); posted 14 (64 KiB): 23 render passes, 349 draws, 1 blit and 1 compute encoders, 1 dispatches
+gpu-host: the display: 12 frames to the app in 1.10 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.01 s, 16.5 ms of the GPU's time (longest 2.4); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.11 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.11 s, 20.8 ms of the GPU's time (longest 3.0); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.08 s, 18.3 ms of the GPU's time (longest 2.5); posted 12 (28 KiB): 12 render passes, 146 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.01 s, 25.4 ms of the GPU's time (longest 7.6); posted 13 (60 KiB): 21 render passes, 338 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: pipeline refused: client 19371 cameracaptured, compute pipeline rwppCornerResponseShort: status 1
+gpu-host: the display: 23 frames to the app in 1.01 s (23 presents asked, 23 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 58 command buffers in 1.05 s, 131.9 ms of the GPU's time (longest 9.9); posted 56 (215 KiB): 57 render passes, 1272 draws, 27 blit and 6 compute encoders, 6 dispatches
+gpu-host: the display: 70 frames to the app in 1.03 s (70 presents asked, 70 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 98 command buffers in 1.00 s, 495.6 ms of the GPU's time (longest 12.0); posted 99 (1263 KiB): 296 render passes, 8012 draws, 5 blit and 15 compute encoders, 15 dispatches
+gpu-host: the display: 63 frames to the app in 1.00 s (63 presents asked, 62 released, 0 dropped, 0 waits for release, 3 held)
+gpu-host: the GPU: 18680 backboardd: 60 command buffers in 1.01 s, 391.3 ms of the GPU's time (longest 10.3); posted 59 (846 KiB): 207 render passes, 5306 draws, 5 blit and 19 compute encoders, 19 dispatches
+gpu-host: the display: 38 frames to the app in 1.00 s (38 presents asked, 39 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 15 command buffers in 1.19 s, 114.7 ms of the GPU's time (longest 49.6); posted 15 (115 KiB): 59 render passes, 571 draws, 1 blit and 2 compute encoders, 2 dispatches
+gpu-host: the display: 14 frames to the app in 1.01 s (14 presents asked, 14 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 79 command buffers in 1.08 s, 422.0 ms of the GPU's time (longest 34.0); posted 80 (554 KiB): 484 render passes, 1904 draws, 22 blit and 6 compute encoders, 22 dispatches
+gpu-host: the display: 48 frames to the app in 1.12 s (48 presents asked, 48 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 88 command buffers in 1.32 s, 387.3 ms of the GPU's time (longest 28.6); posted 87 (441 KiB): 162 render passes, 2717 draws, 21 blit and 31 compute encoders, 152 dispatches
+gpu-host: the display: 65 frames to the app in 1.12 s (65 presents asked, 65 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 63 frames to the app in 1.00 s (63 presents asked, 63 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 85 command buffers in 1.00 s, 536.1 ms of the GPU's time (longest 11.9); posted 87 (1203 KiB): 413 render passes, 7267 draws, 21 blit and 130 compute encoders, 715 dispatches
+gpu-host: the display: 91 frames to the app in 1.00 s (91 presents asked, 90 released, 0 dropped, 0 waits for release, 3 held)
+gpu-host: the GPU: 18680 backboardd: 99 command buffers in 1.01 s, 759.6 ms of the GPU's time (longest 17.5); posted 99 (1669 KiB): 560 render passes, 10175 draws, 7 blit and 184 compute encoders, 1012 dispatches
+gpu-host: the GPU: 18680 backboardd: 92 command buffers in 1.03 s, 684.5 ms of the GPU's time (longest 12.3); posted 90 (1664 KiB): 863 render passes, 8326 draws, 2 blit and 150 compute encoders, 816 dispatches
+gpu-host: the display: 92 frames to the app in 2.08 s (92 presents asked, 93 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 54 command buffers in 1.05 s, 144.9 ms of the GPU's time (longest 28.3); posted 53 (241 KiB): 112 render passes, 1266 draws, 36 blit and 10 compute encoders, 29 dispatches
+gpu-host: the display: 9 frames to the app in 1.03 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 61 command buffers in 1.00 s, 313.1 ms of the GPU's time (longest 15.2); posted 61 (654 KiB): 145 render passes, 4127 draws, 12 blit and 21 compute encoders, 25 dispatches
+gpu-host: the display: 52 frames to the app in 1.00 s (52 presents asked, 52 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 31 command buffers in 1.20 s, 295.6 ms of the GPU's time (longest 28.2); posted 31 (350 KiB): 175 render passes, 1887 draws, 9 blit and 33 compute encoders, 33 dispatches
+gpu-host: the display: 17 frames to the app in 1.07 s (17 presents asked, 17 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 47 frames to the app in 1.01 s (47 presents asked, 47 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 58 command buffers in 1.00 s, 555.1 ms of the GPU's time (longest 26.4); posted 60 (1065 KiB): 367 render passes, 6303 draws, 5 blit and 57 compute encoders, 57 dispatches
+gpu-host: the display: 69 frames to the app in 1.02 s (69 presents asked, 69 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 66 command buffers in 1.01 s, 345.1 ms of the GPU's time (longest 15.7); posted 64 (561 KiB): 110 render passes, 3701 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 24 frames to the app in 1.02 s (24 presents asked, 24 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 22 command buffers in 1.05 s, 92.3 ms of the GPU's time (longest 7.5); posted 22 (103 KiB): 22 render passes, 623 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.01 s, 29.3 ms of the GPU's time (longest 3.0); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.11 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.01 s, 31.6 ms of the GPU's time (longest 4.6); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.09 s, 36.1 ms of the GPU's time (longest 4.8); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.11 s, 31.8 ms of the GPU's time (longest 3.1); posted 12 (28 KiB): 12 render passes, 146 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.10 s, 33.8 ms of the GPU's time (longest 3.7); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.09 s, 34.0 ms of the GPU's time (longest 4.9); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 10 command buffers in 1.00 s, 28.1 ms of the GPU's time (longest 3.9); posted 10 (23 KiB): 10 render passes, 120 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.09 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.00 s, 29.9 ms of the GPU's time (longest 3.0); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.00 s, 44.0 ms of the GPU's time (longest 17.3); posted 12 (56 KiB): 20 render passes, 316 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 12 frames to the app in 1.03 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 13 command buffers in 1.06 s, 73.8 ms of the GPU's time (longest 18.9); posted 12 (56 KiB): 20 render passes, 314 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.08 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.10 s, 33.1 ms of the GPU's time (longest 3.8); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.01 s, 29.6 ms of the GPU's time (longest 3.2); posted 11 (28 KiB): 11 render passes, 152 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.10 s, 31.6 ms of the GPU's time (longest 2.8); posted 12 (31 KiB): 12 render passes, 168 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.02 s, 29.8 ms of the GPU's time (longest 3.2); posted 11 (28 KiB): 11 render passes, 154 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.11 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.04 s, 31.5 ms of the GPU's time (longest 3.1); posted 12 (31 KiB): 12 render passes, 168 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 12 frames to the app in 1.02 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 34 command buffers in 1.06 s, 120.6 ms of the GPU's time (longest 17.2); posted 34 (185 KiB): 62 render passes, 1101 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 33 frames to the app in 1.03 s (33 presents asked, 33 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 26 command buffers in 1.00 s, 152.9 ms of the GPU's time (longest 12.3); posted 27 (322 KiB): 75 render passes, 2022 draws, 0 blit and 6 compute encoders, 6 dispatches
+gpu-host: the display: 38 frames to the app in 1.02 s (38 presents asked, 38 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 42 command buffers in 1.07 s, 243.7 ms of the GPU's time (longest 10.2); posted 42 (532 KiB): 139 render passes, 3282 draws, 5 blit and 9 compute encoders, 9 dispatches
+gpu-host: the display: 37 frames to the app in 1.09 s (37 presents asked, 37 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 40 command buffers in 1.02 s, 224.4 ms of the GPU's time (longest 10.4); posted 40 (432 KiB): 106 render passes, 2684 draws, 6 blit and 11 compute encoders, 11 dispatches
+gpu-host: the display: 23 frames to the app in 1.02 s (23 presents asked, 23 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 22 command buffers in 1.00 s, 47.7 ms of the GPU's time (longest 5.7); posted 21 (89 KiB): 21 render passes, 522 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 27 frames to the app in 1.09 s (27 presents asked, 27 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 18 command buffers in 1.04 s, 60.2 ms of the GPU's time (longest 4.5); posted 18 (67 KiB): 18 render passes, 386 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.05 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.00 s, 26.7 ms of the GPU's time (longest 2.6); posted 11 (27 KiB): 11 render passes, 143 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 12 frames to the app in 1.05 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.00 s, 51.9 ms of the GPU's time (longest 14.3); posted 12 (49 KiB): 20 render passes, 266 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.10 s, 30.1 ms of the GPU's time (longest 2.8); posted 12 (29 KiB): 12 render passes, 156 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.10 s, 30.4 ms of the GPU's time (longest 2.8); posted 12 (29 KiB): 12 render passes, 156 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.00 s, 27.4 ms of the GPU's time (longest 2.7); posted 11 (27 KiB): 11 render passes, 143 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.00 s, 27.8 ms of the GPU's time (longest 2.8); posted 11 (27 KiB): 11 render passes, 143 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 29 frames to the app in 1.01 s (29 presents asked, 28 released, 0 dropped, 0 waits for release, 3 held)
+gpu-host: the GPU: 18680 backboardd: 40 command buffers in 1.01 s, 233.0 ms of the GPU's time (longest 10.8); posted 42 (536 KiB): 126 render passes, 3347 draws, 0 blit and 18 compute encoders, 18 dispatches
+gpu-host: the display: 40 frames to the app in 1.03 s (40 presents asked, 41 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 38 command buffers in 1.01 s, 160.7 ms of the GPU's time (longest 10.2); posted 38 (276 KiB): 59 render passes, 1719 draws, 3 blit and 12 compute encoders, 12 dispatches
+gpu-host: the display: 68 frames to the app in 1.01 s (68 presents asked, 68 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 74 command buffers in 1.00 s, 436.2 ms of the GPU's time (longest 10.5); posted 74 (1045 KiB): 250 render passes, 6546 draws, 2 blit and 18 compute encoders, 18 dispatches
+gpu-host: the display: 29 frames to the app in 1.01 s (29 presents asked, 29 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 22 command buffers in 1.02 s, 82.7 ms of the GPU's time (longest 7.9); posted 20 (122 KiB): 32 render passes, 729 draws, 0 blit and 6 compute encoders, 6 dispatches
+gpu-host: the display: 49 frames to the app in 1.03 s (49 presents asked, 49 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 54 command buffers in 1.00 s, 269.8 ms of the GPU's time (longest 9.2); posted 55 (614 KiB): 160 render passes, 3759 draws, 5 blit and 3 compute encoders, 3 dispatches
+gpu-host: the display: 45 frames to the app in 1.03 s (45 presents asked, 45 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 45 command buffers in 1.02 s, 277.4 ms of the GPU's time (longest 10.6); posted 44 (569 KiB): 120 render passes, 3608 draws, 0 blit and 25 compute encoders, 25 dispatches
+gpu-host: the display: 48 frames to the app in 1.00 s (48 presents asked, 48 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 54 command buffers in 1.03 s, 246.9 ms of the GPU's time (longest 9.1); posted 54 (591 KiB): 153 render passes, 3615 draws, 5 blit and 4 compute encoders, 4 dispatches
+gpu-host: the display: 57 frames to the app in 1.01 s (57 presents asked, 57 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 60 command buffers in 1.03 s, 274.0 ms of the GPU's time (longest 11.7); posted 60 (561 KiB): 124 render passes, 3492 draws, 0 blit and 19 compute encoders, 19 dispatches
+gpu-host: the display: 29 frames to the app in 1.03 s (29 presents asked, 29 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 29 command buffers in 1.01 s, 60.1 ms of the GPU's time (longest 2.9); posted 29 (59 KiB): 29 render passes, 261 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the GPU: 18680 backboardd: 2 command buffers in 1.66 s, 30.5 ms of the GPU's time (longest 25.9); posted 2 (23 KiB): 12 render passes, 118 draws, 0 blit and 2 compute encoders, 2 dispatches
+gpu-host: the display: 9 frames to the app in 1.94 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 18 frames to the app in 1.12 s (18 presents asked, 18 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 24 command buffers in 1.11 s, 305.5 ms of the GPU's time (longest 36.2); posted 24 (414 KiB): 202 render passes, 2152 draws, 4 blit and 36 compute encoders, 115 dispatches
+gpu-host: the display: 4 frames to the app in 1.12 s (4 presents asked, 4 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 25 command buffers in 1.16 s, 129.0 ms of the GPU's time (longest 30.9); posted 25 (127 KiB): 21 render passes, 846 draws, 18 blit and 5 compute encoders, 19 dispatches
+gpu-host: the display: 6 frames to the app in 1.01 s (6 presents asked, 6 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 10 command buffers in 1.00 s, 24.8 ms of the GPU's time (longest 2.8); posted 10 (26 KiB): 10 render passes, 122 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 9 frames to the app in 1.00 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 9 frames to the app in 1.00 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.03 s, 27.7 ms of the GPU's time (longest 2.7); posted 11 (28 KiB): 11 render passes, 133 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 9 frames to the app in 1.00 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 10 command buffers in 1.01 s, 24.8 ms of the GPU's time (longest 2.8); posted 10 (26 KiB): 10 render passes, 121 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 9 frames to the app in 1.01 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.24 s, 27.9 ms of the GPU's time (longest 2.8); posted 11 (28 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.03 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.04 s, 31.0 ms of the GPU's time (longest 4.9); posted 11 (28 KiB): 11 render passes, 133 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.04 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.50 s, 29.2 ms of the GPU's time (longest 3.0); posted 11 (29 KiB): 11 render passes, 135 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 9 frames to the app in 1.00 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 10 command buffers in 1.00 s, 27.8 ms of the GPU's time (longest 4.5); posted 10 (26 KiB): 10 render passes, 121 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.04 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.04 s, 31.4 ms of the GPU's time (longest 5.7); posted 11 (28 KiB): 11 render passes, 133 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 9 frames to the app in 1.00 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 10 command buffers in 1.01 s, 25.4 ms of the GPU's time (longest 8.4); posted 10 (41 KiB): 15 render passes, 218 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.04 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 43 command buffers in 1.73 s, 323.1 ms of the GPU's time (longest 27.2); posted 44 (501 KiB): 259 render passes, 2290 draws, 0 blit and 57 compute encoders, 105 dispatches
+gpu-host: the display: 41 frames to the app in 1.76 s (41 presents asked, 41 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 87 command buffers in 1.00 s, 501.4 ms of the GPU's time (longest 10.6); posted 87 (1131 KiB): 279 render passes, 7043 draws, 5 blit and 25 compute encoders, 25 dispatches
+gpu-host: the display: 82 frames to the app in 1.01 s (82 presents asked, 82 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 45 frames to the app in 1.01 s (45 presents asked, 44 released, 0 dropped, 0 waits for release, 3 held)
+gpu-host: the GPU: 18680 backboardd: 52 command buffers in 1.01 s, 309.5 ms of the GPU's time (longest 9.3); posted 52 (741 KiB): 187 render passes, 4643 draws, 6 blit and 6 compute encoders, 6 dispatches
+gpu-host: the display: 61 frames to the app in 1.00 s (61 presents asked, 62 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 66 command buffers in 1.09 s, 421.0 ms of the GPU's time (longest 12.0); posted 65 (916 KiB): 216 render passes, 5778 draws, 5 blit and 24 compute encoders, 24 dispatches
+gpu-host: the display: 26 frames to the app in 1.03 s (26 presents asked, 26 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 30 command buffers in 1.01 s, 154.3 ms of the GPU's time (longest 19.3); posted 30 (241 KiB): 66 render passes, 1420 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 14 frames to the app in 1.07 s (14 presents asked, 14 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.10 s, 31.7 ms of the GPU's time (longest 2.9); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.10 s, 31.5 ms of the GPU's time (longest 2.8); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.10 s, 30.8 ms of the GPU's time (longest 2.8); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 12 command buffers in 1.15 s, 32.1 ms of the GPU's time (longest 3.3); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.01 s, 28.4 ms of the GPU's time (longest 2.8); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.02 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 11 command buffers in 1.01 s, 28.6 ms of the GPU's time (longest 2.7); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)

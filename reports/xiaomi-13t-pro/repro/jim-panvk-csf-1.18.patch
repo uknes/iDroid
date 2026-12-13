@@ -1,0 +1,29 @@
+--- a/src/panfrost/lib/kmod/kbase_kmod.c
++++ b/src/panfrost/lib/kmod/kbase_kmod.c
+@@ -2157,6 +2157,14 @@
+    _IOWR(KBASE_IOCTL_TYPE, 51, struct kbase_ioctl_cs_get_glb_iface)
+ #define KBASE_IOCTL_CS_QUEUE_GROUP_CREATE                                                         \
+    _IOWR(KBASE_IOCTL_TYPE, 58, union kbase_ioctl_cs_queue_group_create)
++/* CSF UAPI 1.7 through 1.18 uses ioctl 58 with the 40-byte input
++ * prefix. The reserved final word in that ABI is zero in our request.
++ */
++#define KBASE_IOCTL_CS_QUEUE_GROUP_CREATE_1_18                                                    \
++   _IOC(_IOC_READ | _IOC_WRITE, KBASE_IOCTL_TYPE, 58,                                              \
++        offsetof(union kbase_ioctl_cs_queue_group_create, in.padding))
++static_assert(offsetof(union kbase_ioctl_cs_queue_group_create, in.padding) == 40,
++              "legacy CSF queue group input size");
+ 
+ /* BASE_CSF_NOTIFICATION_*: what a read() of the context's fd returns, 64 bytes each. */
+ #define KBASE_CSF_NOTIFICATION_SIZE              64
+@@ -2557,7 +2565,10 @@
+          .compute_max = max_compute,
+       },
+    };
+-   if (pan_kmod_ioctl(dev->fd, KBASE_IOCTL_CS_QUEUE_GROUP_CREATE, &gc)) {
++   int ret = pan_kmod_ioctl(dev->fd, KBASE_IOCTL_CS_QUEUE_GROUP_CREATE, &gc);
++   if (ret && errno == ENOTTY)
++      ret = pan_kmod_ioctl(dev->fd, KBASE_IOCTL_CS_QUEUE_GROUP_CREATE_1_18, &gc);
++   if (ret) {
+       mesa_loge("kbase: CS_QUEUE_GROUP_CREATE failed (err=%d)", errno);
+       goto err_free_seq;
+    }

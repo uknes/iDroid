@@ -70,16 +70,38 @@ if [ -f build/gpu/host/bin/gpu-host ] && { [ -d build/gpu/bundle/reims-graphics.
   fi
   (cd "$O" && zip -q -r base.apk lib/arm64-v8a/libgpuhost.so lib/arm64-v8a/libreims_vgpu.so \
     lib/arm64-v8a/libreims_vgpu_compile.so $GPU_ASSETS)
-  # Turnip and what loads it (scripts/build-gpu.sh driver), which the host takes where the
-  # device's own driver is below the floor (app/src/.../Gpu.java), with their licenses.
+  # The loader and its hooks (scripts/build-gpu.sh shim or driver).
+  DRIVER_LIBS=""
+  if [ -f build/gpu/driver/libvulkan_freedreno.so ] || [ -n "${PANVK:-}" ]; then
+    for lib in libidroid_vulkan.so libmain_hook.so libhook_impl.so libfile_redirect_hook.so libgsl_alloc_hook.so; do
+      cp "build/gpu/driver/$lib" "$O/lib/arm64-v8a/"
+      DRIVER_LIBS="$DRIVER_LIBS lib/arm64-v8a/$lib"
+    done
+  fi
+  # Turnip, which the host takes where the device's own driver is below the floor.
   if [ -f build/gpu/driver/libvulkan_freedreno.so ]; then
-    cp build/gpu/driver/*.so "$O/lib/arm64-v8a/"
-    DRIVER_LIBS="$(cd build/gpu/driver && ls *.so | sed 's|^|lib/arm64-v8a/|')"
-    (cd "$O" && zip -q base.apk $DRIVER_LIBS)
+    cp build/gpu/driver/libvulkan_freedreno.so "$O/lib/arm64-v8a/"
+    DRIVER_LIBS="$DRIVER_LIBS lib/arm64-v8a/libvulkan_freedreno.so"
   else
     echo "build-apk.sh: no build/gpu/driver: no Turnip where the device's driver is below the floor"
   fi
+  # Optional local Android PanVK for bring-up. The source and notices accompany a packaged driver.
+  if [ -n "${PANVK:-}" ]; then
+    if [ ! -s "$PANVK" ] || [ ! -s "${PANVK_NOTICES:-}" ]; then
+      echo "build-apk.sh: PANVK needs an Android driver and PANVK_NOTICES=FILE" >&2
+      exit 1
+    fi
+    cp "$PANVK" "$O/lib/arm64-v8a/libvulkan_panfrost.so"
+    DRIVER_LIBS="$DRIVER_LIBS lib/arm64-v8a/libvulkan_panfrost.so"
+  fi
+  if [ -n "$DRIVER_LIBS" ]; then
+    (cd "$O" && zip -q base.apk $DRIVER_LIBS)
+  fi
 else
+  if [ -n "${PANVK:-}" ]; then
+    echo "build-apk.sh: PANVK requires a complete GPU build" >&2
+    exit 1
+  fi
   echo "build-apk.sh: no build/gpu: the app will draw on the CPU"
 fi
 # The firmware's preparation on the device (tools/fwprep, Go with cgo for LZFSE): what the
@@ -116,6 +138,15 @@ fi
 if [ -f "$O/lib/arm64-v8a/libvulkan_freedreno.so" ]; then
   mkdir -p "$O/assets"
   cat build/gpu/driver/LICENSES.txt >> "$O/assets/NOTICES.txt"
+  (cd "$O" && zip -q base.apk assets/NOTICES.txt)
+fi
+if [ -f "$O/lib/arm64-v8a/libvulkan_panfrost.so" ]; then
+  mkdir -p "$O/assets"
+  if [ ! -f "$O/lib/arm64-v8a/libvulkan_freedreno.so" ]; then
+    cat build/gpu/driver/SHIM-LICENSES.txt >> "$O/assets/NOTICES.txt"
+  fi
+  printf '\n== Experimental PanVK driver ==\n' >> "$O/assets/NOTICES.txt"
+  cat "$PANVK_NOTICES" >> "$O/assets/NOTICES.txt"
   (cd "$O" && zip -q base.apk assets/NOTICES.txt)
 fi
 if [ -f build/camera/ISP.mediacapture ]; then

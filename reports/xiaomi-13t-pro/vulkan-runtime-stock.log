@@ -1,0 +1,4 @@
+Exit status: 0
+{"device":"Mali-G715-Immortalis MC11","driverID":9,"driver":"Mali-G715-Immortalis MC11","driverInfo":"v1.r38p1-01eac0.c1a71ccca2acf211eb87c5db5322f569","apiVersion":4206811,"shaderInt64":0,"bufferDeviceAddress":1,"subgroupSize":16}
+{"logicalDevice":"created"}
+{"bdaCompute":"skipped missing shaderInt64 or bufferDeviceAddress"}

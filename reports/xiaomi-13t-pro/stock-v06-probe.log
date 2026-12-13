@@ -1,0 +1,10 @@
+APK SHA-256: a4b7cf4301c6d88008ebff44141356c4bcd71308b04e8a9189c143a6d7a6f31c
+Packaged libraries: libgpuhost.so, libreims_vgpu.so, libreims_vgpu_compile.so, libidroid_vulkan.so, libmain_hook.so, libhook_impl.so, libfile_redirect_hook.so, libgsl_alloc_hook.so
+Exit status: 1
+reims-vgpu: Mali-G715-Immortalis MC11: the device is below the runtime's floor: it lacks VkPhysicalDeviceFeatures.shaderInt64
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (Mali-G715-Immortalis MC11: the device is below the runtime's floor: it lacks VkPhysicalDeviceFeatures.shaderInt64); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-refused-no-device 1

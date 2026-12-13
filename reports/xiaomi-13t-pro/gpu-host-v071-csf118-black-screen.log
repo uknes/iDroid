@@ -1,0 +1,350 @@
+gpu-host: Vulkan through the driver in [iDroid data]/files/dev/xiaomi-final-panvk-1797174908247821100/
+libidroid_vulkan: the driver [iDroid data]/files/dev/xiaomi-final-panvk-1797174908247821100/libvulkan_panfrost.so
+gpu-host: client 1 opened (13093 backboardd)
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-denormals): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-fast-math-rewrites): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-color-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-interpolation): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-half-output-fast-math-blend): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-half-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-nan-encoding): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: calls: 13093 backboardd: 74 in 1.14 s, 412.4 ms here; 4/0x3:1x0.0ms 4/0x5:13x0.8ms 4/0x100:1x0.0ms 4/0x101:9x0.6ms 4/0x102:4x57.5ms 4/0x103:3x8.5ms 4/0x104:1x0.0ms 4/0x105:39x343.6ms 4/0x106:1x0.0ms 4/0x109:1x1.4ms 4/0x10b:1x0.0ms; submits by type 515:1 521:1 523:1 525:1 528:1 529:24 530:2 531:7 540:1; asleep for completions: 4/0x107:6x369.2ms
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-pixel-sampler-scaling): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-nan-encoding): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-half-texel-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-srgb-texel-decode): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-sampling): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-division): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-min-max): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-dot): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-undefined-fetch-in-helpers): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-pack-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-arithmetic): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-texel-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 6 completions over a 1.1 s window, the GPU ran 7.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 80 ms, p99 80 ms, max 80 ms, mean 14 ms
+gpu-host: the GPU: 13093 backboardd: 6 command buffers in 1.06 s, 7.2 ms of the GPU's time (longest 5.4); posted 5 (0 KiB): 0 render passes, 0 draws, 5 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: the session takes 32 of the 48 threads
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-simdgroup-access-order): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-transcendentals): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-transcendentals): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-bicubic-filter-arithmetic): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-fma): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-mix): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-reduction-order): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: calls: 13093 backboardd: 39 in 1.49 s, 96.7 ms here; 4/0:3x0.1ms 4/0x5:8x3.2ms 4/0x9:2x0.0ms 4/0x101:4x0.1ms 4/0x103:1x0.6ms 4/0x105:16x89.2ms 4/0x109:1x3.0ms 4/0x10c:2x0.0ms 6/0:2x0.4ms; submits by type 515:2 521:1 522:1 525:2 528:1 529:8 540:1; asleep for completions: 4/0x107:11x1310.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 3 completions over a 1.2 s window, the GPU ran 11.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 2 ms
+gpu-host: the display: 3 frames to the app in 1.18 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 3 frames in 1.18 s took 18.9 ms from swap to picture at the median (longest 71.8) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 5 in 1.06 s, 3.9 ms here; 4/0x5:2x0.1ms 4/0x9:1x0.0ms 4/0x102:1x3.9ms 4/0x10c:1x0.0ms; asleep for completions: 4/0x107:3x931.6ms
+reims-vgpu: renderCommandEncoderWithDescriptor:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-rounded-resolve): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: calls: 13093 backboardd: 2 in 1.22 s, 0.9 ms here; 4/0:1x0.0ms 4/0x102:1x0.9ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 1 completions over a 2.3 s window, the GPU ran 5.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 13093 backboardd: 4 command buffers in 3.23 s, 17.5 ms of the GPU's time (longest 5.8); posted 3 (3 KiB): 3 render passes, 9 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: the session takes 32 of the 58 threads
+gpu-host: the frame hint: 1 frames in 2.28 s took 7.4 ms from swap to picture at the median (longest 7.4) against 6.25 ms; 32 threads
+gpu-host: the display: 1 frames to the app in 2.30 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+reims-vgpu: newTextureWithDescriptor:iosurface:plane:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-plane-sample-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: calls: 13093 backboardd: 3 in 9.88 s, 0.0 ms here; 4/0x5:1x0.0ms 4/0x9:1x0.0ms 4/0x10c:1x0.0ms; asleep for completions: 4/0x107:3x2277.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 1 completions over a 10.1 s window, the GPU ran 11.8 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 2 ms
+gpu-host: the display: 1 frames to the app in 10.08 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: the session takes 32 of the 60 threads
+gpu-host: the frame hint: 1 frames in 10.09 s took 12.0 ms from swap to picture at the median (longest 12.0) against 6.25 ms; 32 threads
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-unmeasured-group-speculation): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: calls: 13093 backboardd: 28 in 1.09 s, 926.4 ms here; 4/0:2x0.1ms 4/0x5:4x0.1ms 4/0x9:2x0.0ms 4/0x101:1x0.0ms 4/0x105:17x926.1ms 4/0x10c:2x0.0ms; submits by type 514:2 515:1 525:10 536:3 539:1; asleep for completions: 4/0x107:6x10709.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 2 completions over a 1.1 s window, the GPU ran 8.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the GPU: 13093 backboardd: 3 command buffers in 1.08 s, 20.3 ms of the GPU's time (longest 11.8); posted 3 (2 KiB): 2 render passes, 9 draws, 1 blit and 0 compute encoders, 0 dispatches
+reims-vgpu: newTextureWithDescriptor:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-compressed-texel-decode): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: calls: 13093 backboardd: 56 in 1.00 s, 860.7 ms here; 4/0:1x0.1ms 4/0x5:27x1.2ms 4/0x101:2x0.1ms 4/0x105:26x859.3ms; submits by type 515:2 522:1 525:11 526:2 536:2 539:8; asleep for completions: 4/0x107:23x1440.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 12 completions over a 1.0 s window, the GPU ran 5.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 13093 backboardd: 21 command buffers in 1.08 s, 9.3 ms of the GPU's time (longest 0.8); posted 21 (4 KiB): 0 render passes, 0 draws, 21 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 106 in 1.06 s, 674.5 ms here; 4/0:2x0.1ms 4/0x5:53x2.5ms 4/0x101:3x0.1ms 4/0x105:46x671.9ms 4/0x106:1x0.0ms 4/0x10c:1x0.0ms; submits by type 515:2 525:16 536:1 539:27; asleep for completions: 4/0x107:41x1047.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 19 completions over a 1.1 s window, the GPU ran 34.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 206 ms, p99 206 ms, max 206 ms, mean 11 ms
+gpu-host: the display: 2 frames to the app in 3.14 s (2 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: the session takes 32 of the 62 threads
+gpu-host: the frame hint: 2 frames in 3.15 s took 240.2 ms from swap to picture at the median (longest 240.2) against 6.25 ms; 32 threads
+gpu-host: the GPU: 13093 backboardd: 18 command buffers in 1.34 s, 89.6 ms of the GPU's time (longest 26.9); posted 20 (80 KiB): 30 render passes, 446 draws, 13 blit and 2 compute encoders, 2 dispatches
+gpu-host: calls: 13093 backboardd: 77 in 1.02 s, 256.9 ms here; 4/0:10x0.6ms 4/0x5:24x0.9ms 4/0x8:1x13.7ms 4/0x9:12x0.0ms 4/0x101:1x0.0ms 4/0x105:17x241.0ms 4/0x109:1x0.6ms 4/0x10c:11x0.0ms; submits by type 513:1 521:1 525:4 536:2 539:8 540:1; asleep for completions: 4/0x107:40x910.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 16 completions over a 1.1 s window, the GPU ran 76.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 0 ms
+gpu-host: the frame hint: 11 frames in 1.09 s took 8.6 ms from swap to picture at the median (longest 120.9) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 13 command buffers in 1.10 s, 26.6 ms of the GPU's time (longest 2.6); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 46 in 1.00 s, 2.4 ms here; 4/0:12x0.5ms 4/0x5:8x0.2ms 4/0x9:11x0.0ms 4/0x101:1x0.0ms 4/0x102:1x1.5ms 4/0x105:1x0.0ms 4/0x10c:12x0.0ms; submits by type 515:1; asleep for completions: 4/0x107:37x1069.7ms
+gpu-host: the frame hint: the session takes 32 of the 76 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 13 completions over a 1.0 s window, the GPU ran 56.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms
+gpu-host: the display: 12 frames to the app in 1.03 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 12 frames in 1.03 s took 15.4 ms from swap to picture at the median (longest 40.5) against 6.25 ms; 32 threads
+gpu-host: the GPU: 13093 backboardd: 14 command buffers in 1.09 s, 61.7 ms of the GPU's time (longest 21.4); posted 14 (63 KiB): 23 render passes, 347 draws, 1 blit and 1 compute encoders, 1 dispatches
+gpu-host: calls: 13093 backboardd: 33 in 1.00 s, 0.5 ms here; 4/0:10x0.5ms 4/0x5:2x0.0ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:31x990.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 27.0 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the frame hint: 11 frames in 1.10 s took 4.8 ms from swap to picture at the median (longest 6.2) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.00 s, 27.0 ms of the GPU's time (longest 2.5); posted 11 (26 KiB): 11 render passes, 134 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 33 in 1.00 s, 1.4 ms here; 4/0:11x0.7ms 4/0x5:1x0.0ms 4/0x9:10x0.0ms 4/0x102:1x0.7ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:30x990.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 24.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the frame hint: 10 frames in 1.00 s took 5.8 ms from swap to picture at the median (longest 7.4) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 29.5 ms of the GPU's time (longest 2.5); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 32 in 1.01 s, 0.6 ms here; 4/0:10x0.6ms 4/0x5:1x0.0ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:31x1082.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 27.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the frame hint: 11 frames in 1.10 s took 5.7 ms from swap to picture at the median (longest 6.9) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 29 in 1.00 s, 1.5 ms here; 4/0:10x1.4ms 4/0x9:10x0.0ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:29x972.3ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.01 s, 27.0 ms of the GPU's time (longest 2.5); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: the session takes 32 of the 78 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 26.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 1 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.10 s took 8.3 ms from swap to picture at the median (longest 25.0) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 0.8 ms here; 4/0:10x0.7ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:29x989.0ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.01 s, 26.3 ms of the GPU's time (longest 2.7); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 24.3 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms
+gpu-host: the frame hint: 10 frames in 1.02 s took 9.8 ms from swap to picture at the median (longest 14.6) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.02 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 29 in 1.01 s, 1.1 ms here; 4/0:10x1.1ms 4/0x9:10x0.0ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:32x989.3ms
+gpu-host: the frame hint: the session takes 32 of the 80 threads
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.00 s, 23.1 ms of the GPU's time (longest 2.7); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 22.9 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 2 ms
+gpu-host: the frame hint: 11 frames in 1.09 s took 14.1 ms from swap to picture at the median (longest 26.1) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.5 ms here; 4/0:10x1.4ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:31x946.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 19.6 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 2 ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.09 s, 24.3 ms of the GPU's time (longest 2.8); posted 12 (28 KiB): 12 render passes, 146 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 10 frames in 1.01 s took 18.0 ms from swap to picture at the median (longest 28.9) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 32 in 1.01 s, 1.1 ms here; 4/0:11x1.0ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:33x1045.0ms
+gpu-host: the frame hint: the session takes 32 of the 79 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 20.8 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 3 ms
+gpu-host: the frame hint: 10 frames in 1.01 s took 16.4 ms from swap to picture at the median (longest 26.7) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 24.6 ms of the GPU's time (longest 2.9); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 30 in 1.00 s, 1.2 ms here; 4/0:10x1.1ms 4/0x9:10x0.1ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:30x958.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 21.8 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 1 ms
+gpu-host: the frame hint: 10 frames in 1.04 s took 12.4 ms from swap to picture at the median (longest 19.6) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.03 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 27.7 ms of the GPU's time (longest 2.6); posted 12 (30 KiB): 12 render passes, 156 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: the session takes 32 of the 73 threads
+gpu-host: calls: 13093 backboardd: 31 in 1.02 s, 1.0 ms here; 4/0:10x1.0ms 4/0x9:11x0.1ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:31x983.9ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.0 s window, the GPU ran 22.9 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 3 ms
+gpu-host: the display: 11 frames to the app in 1.04 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.04 s took 15.9 ms from swap to picture at the median (longest 26.2) against 6.25 ms; 32 threads
+gpu-host: the GPU: 13093 backboardd: 13 command buffers in 1.00 s, 81.6 ms of the GPU's time (longest 18.2); posted 13 (87 KiB): 29 render passes, 514 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 60 in 1.02 s, 2.7 ms here; 4/0:14x1.1ms 4/0x5:18x1.5ms 4/0x9:14x0.0ms 4/0x10c:14x0.0ms; asleep for completions: 4/0x107:42x1029.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 15 completions over a 1.0 s window, the GPU ran 173.7 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 2 ms
+gpu-host: the display: 15 frames to the app in 1.03 s (15 presents asked, 15 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 15 frames in 1.03 s took 24.1 ms from swap to picture at the median (longest 36.2) against 6.25 ms; 32 threads
+gpu-host: the GPU: 13093 backboardd: 16 command buffers in 1.02 s, 163.8 ms of the GPU's time (longest 19.2); posted 16 (188 KiB): 60 render passes, 1137 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: the session takes 32 of the 75 threads
+gpu-host: calls: 13093 backboardd: 61 in 1.06 s, 2.9 ms here; 4/0:14x2.2ms 4/0x5:19x0.6ms 4/0x9:14x0.0ms 4/0x10c:14x0.0ms; asleep for completions: 4/0x107:42x968.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 12 completions over a 1.0 s window, the GPU ran 82.5 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 1 ms
+gpu-host: the frame hint: 12 frames in 1.02 s took 16.3 ms from swap to picture at the median (longest 39.5) against 6.25 ms; 32 threads
+gpu-host: the display: 12 frames to the app in 1.02 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.11 s, 52.9 ms of the GPU's time (longest 16.7); posted 12 (58 KiB): 20 render passes, 338 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 36 in 1.01 s, 2.1 ms here; 4/0:10x1.3ms 4/0x5:5x0.6ms 4/0x9:10x0.2ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:37x1055.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 37.3 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 10 ms, p99 10 ms, max 10 ms, mean 4 ms
+gpu-host: the display: 11 frames to the app in 1.06 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.06 s took 19.4 ms from swap to picture at the median (longest 36.5) against 6.25 ms; 32 threads
+gpu-host: the frame hint: the session takes 32 of the 75 threads
+gpu-host: calls: 13093 backboardd: 32 in 1.09 s, 0.7 ms here; 4/0:11x0.6ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:29x982.2ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 21.1 ms of the GPU's time (longest 2.5); posted 12 (31 KiB): 12 render passes, 168 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 15.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms
+gpu-host: the frame hint: 11 frames in 1.09 s took 7.7 ms from swap to picture at the median (longest 19.8) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 0.3 ms here; 4/0:10x0.3ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:32x1090.3ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 17.2 ms of the GPU's time (longest 2.5); posted 12 (31 KiB): 12 render passes, 168 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 16.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 1 ms
+gpu-host: the frame hint: 10 frames in 1.01 s took 12.2 ms from swap to picture at the median (longest 17.4) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: the session takes 32 of the 73 threads
+gpu-host: calls: 13093 backboardd: 30 in 1.01 s, 1.1 ms here; 4/0:10x1.0ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:31x975.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 23.2 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 1 ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.09 s, 25.6 ms of the GPU's time (longest 3.5); posted 12 (30 KiB): 12 render passes, 158 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 11 frames in 1.09 s took 12.5 ms from swap to picture at the median (longest 17.7) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 29 in 1.00 s, 0.8 ms here; 4/0:10x0.7ms 4/0x9:10x0.0ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:28x874.1ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 23.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 10 ms, p99 10 ms, max 10 ms, mean 1 ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.00 s, 23.1 ms of the GPU's time (longest 2.8); posted 11 (27 KiB): 11 render passes, 143 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 11 frames in 1.10 s took 6.8 ms from swap to picture at the median (longest 18.0) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: the session takes 32 of the 74 threads
+gpu-host: calls: 13093 backboardd: 33 in 1.09 s, 1.2 ms here; 4/0:11x1.1ms 4/0x9:11x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:34x1073.9ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 27.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.10 s took 8.4 ms from swap to picture at the median (longest 10.8) against 6.25 ms; 32 threads
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 29.7 ms of the GPU's time (longest 2.7); posted 12 (30 KiB): 12 render passes, 160 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 30 in 1.01 s, 0.9 ms here; 4/0:10x0.8ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:32x1002.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 25.6 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 2 ms
+gpu-host: the frame hint: 10 frames in 1.02 s took 15.8 ms from swap to picture at the median (longest 24.2) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.02 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.01 s, 28.2 ms of the GPU's time (longest 2.9); posted 11 (27 KiB): 11 render passes, 143 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: the session takes 32 of the 69 threads
+gpu-host: calls: 13093 backboardd: 31 in 1.01 s, 1.3 ms here; 4/0:10x1.3ms 4/0x9:10x0.1ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:34x1046.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.1 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 2 ms
+gpu-host: the frame hint: 11 frames in 1.13 s took 15.8 ms from swap to picture at the median (longest 18.5) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.13 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 10 command buffers in 1.00 s, 25.2 ms of the GPU's time (longest 2.8); posted 10 (25 KiB): 10 render passes, 130 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 38 in 1.00 s, 54.4 ms here; 4/0:9x0.9ms 4/0x5:6x0.4ms 4/0x9:10x0.0ms 4/0x105:3x53.0ms 4/0x10c:10x0.0ms; submits by type 525:2 536:1; asleep for completions: 4/0x107:31x985.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 12 completions over a 1.1 s window, the GPU ran 50.0 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 2 ms
+gpu-host: the frame hint: 11 frames in 1.07 s took 17.2 ms from swap to picture at the median (longest 28.0) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.07 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 13 command buffers in 1.01 s, 52.6 ms of the GPU's time (longest 13.6); posted 13 (49 KiB): 20 render passes, 266 draws, 1 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 35 in 1.08 s, 2.0 ms here; 4/0:11x1.2ms 4/0x5:3x0.4ms 4/0x9:11x0.3ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:33x952.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 29.5 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 2 ms
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.09 s took 14.3 ms from swap to picture at the median (longest 24.4) against 6.25 ms; 32 threads
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 32.0 ms of the GPU's time (longest 2.9); posted 12 (30 KiB): 12 render passes, 156 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 31 in 1.01 s, 1.1 ms here; 4/0:10x1.0ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:32x1063.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 27.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.08 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: the session takes 32 of the 68 threads
+gpu-host: the frame hint: 11 frames in 1.08 s took 5.7 ms from swap to picture at the median (longest 10.8) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 32 in 1.09 s, 0.7 ms here; 4/0:11x0.7ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:31x983.8ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 29.4 ms of the GPU's time (longest 2.6); posted 12 (30 KiB): 12 render passes, 156 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 25.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms
+gpu-host: the display: 10 frames to the app in 1.02 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 10 frames in 1.02 s took 6.9 ms from swap to picture at the median (longest 18.1) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 30 in 1.01 s, 1.0 ms here; 4/0:10x0.9ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:33x1009.2ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.00 s, 28.9 ms of the GPU's time (longest 2.9); posted 11 (28 KiB): 11 render passes, 147 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 29.4 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 2 ms
+gpu-host: the frame hint: 11 frames in 1.09 s took 15.3 ms from swap to picture at the median (longest 22.5) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.3 ms here; 4/0:10x1.2ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:31x1033.5ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.14 s, 31.3 ms of the GPU's time (longest 3.0); posted 12 (30 KiB): 12 render passes, 156 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.6 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 1 ms
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.09 s took 8.7 ms from swap to picture at the median (longest 25.7) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 32 in 1.08 s, 1.4 ms here; 4/0:11x1.4ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:32x984.5ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.01 s, 29.4 ms of the GPU's time (longest 2.9); posted 11 (27 KiB): 11 render passes, 143 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 27.1 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 2 ms
+gpu-host: the frame hint: 10 frames in 1.01 s took 12.2 ms from swap to picture at the median (longest 25.7) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 30 in 1.01 s, 1.6 ms here; 4/0:10x1.5ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:30x981.9ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.09 s, 32.1 ms of the GPU's time (longest 3.0); posted 12 (30 KiB): 12 render passes, 156 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 26.8 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 3 ms
+gpu-host: the frame hint: 10 frames in 1.00 s took 18.3 ms from swap to picture at the median (longest 22.2) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.6 ms here; 4/0:10x1.5ms 4/0x9:10x0.1ms 4/0x10c:11x0.1ms; asleep for completions: 4/0x107:33x1036.2ms
+gpu-host: the frame hint: the session takes 32 of the 65 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 26.1 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 10 ms, p99 10 ms, max 10 ms, mean 4 ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.09 s, 31.7 ms of the GPU's time (longest 2.9); posted 12 (30 KiB): 12 render passes, 156 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 10 frames in 1.01 s took 19.0 ms from swap to picture at the median (longest 26.1) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 30 in 1.00 s, 1.6 ms here; 4/0:10x1.4ms 4/0x9:10x0.2ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:30x938.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.8 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 11 ms, p99 11 ms, max 11 ms, mean 4 ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.00 s, 28.8 ms of the GPU's time (longest 2.8); posted 11 (28 KiB): 11 render passes, 147 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 11 frames in 1.11 s took 20.3 ms from swap to picture at the median (longest 28.7) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.11 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 31 in 1.01 s, 2.3 ms here; 4/0:10x2.1ms 4/0x9:11x0.1ms 4/0x10c:10x0.1ms; asleep for completions: 4/0x107:33x947.7ms
+gpu-host: the frame hint: the session takes 32 of the 64 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 29.0 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 3 ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.01 s, 29.0 ms of the GPU's time (longest 2.8); posted 11 (27 KiB): 11 render passes, 143 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 11 frames in 1.10 s took 19.0 ms from swap to picture at the median (longest 25.2) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 32 in 1.01 s, 1.8 ms here; 4/0:11x1.5ms 4/0x9:10x0.1ms 4/0x10c:11x0.1ms; asleep for completions: 4/0x107:32x1035.9ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 29.7 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 2 ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.01 s, 29.7 ms of the GPU's time (longest 3.0); posted 11 (27 KiB): 11 render passes, 140 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 30 in 1.01 s, 1.7 ms here; 4/0:10x1.6ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:31x969.1ms
+gpu-host: the frame hint: 11 frames in 1.10 s took 15.3 ms from swap to picture at the median (longest 26.4) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.4 ms here; 4/0:10x1.3ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:33x974.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.4 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 1 ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.01 s, 28.4 ms of the GPU's time (longest 2.7); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 11 frames in 1.09 s took 11.4 ms from swap to picture at the median (longest 19.2) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 32 in 1.01 s, 1.2 ms here; 4/0:11x1.1ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:36x1053.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.4 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 2 ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.06 s, 28.4 ms of the GPU's time (longest 2.8); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 11 frames in 1.15 s took 14.8 ms from swap to picture at the median (longest 22.6) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.15 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.2 ms here; 4/0:10x1.1ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:33x968.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.0 s window, the GPU ran 28.9 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 2 ms
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.01 s, 28.9 ms of the GPU's time (longest 2.9); posted 11 (26 KiB): 11 render passes, 134 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.04 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.04 s took 14.2 ms from swap to picture at the median (longest 19.9) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 32 in 1.01 s, 1.3 ms here; 4/0:11x1.3ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:32x1059.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 26.2 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 1 ms
+gpu-host: the frame hint: 10 frames in 1.00 s took 13.8 ms from swap to picture at the median (longest 17.1) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.00 s, 28.7 ms of the GPU's time (longest 2.9); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 29 in 1.04 s, 1.3 ms here; 4/0:10x1.2ms 4/0x9:10x0.0ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:29x877.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.09 s took 9.7 ms from swap to picture at the median (longest 11.6) against 6.25 ms; 32 threads
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.09 s, 30.5 ms of the GPU's time (longest 2.8); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 33 in 1.05 s, 1.5 ms here; 4/0:11x1.4ms 4/0x9:11x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:33x1071.7ms
+gpu-host: the frame hint: 10 frames in 1.00 s took 9.2 ms from swap to picture at the median (longest 13.2) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 27.8 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 30.9 ms of the GPU's time (longest 2.7); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 30 in 1.00 s, 1.2 ms here; 4/0:10x1.2ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:30x981.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 10 completions over a 1.0 s window, the GPU ran 26.2 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 1 ms
+gpu-host: the frame hint: 11 frames in 1.10 s took 10.1 ms from swap to picture at the median (longest 16.3) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 31.1 ms of the GPU's time (longest 3.0); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 46 in 1.00 s, 2.4 ms here; 4/0:11x1.2ms 4/0x5:11x1.1ms 4/0x9:12x0.0ms 4/0x10c:12x0.0ms; asleep for completions: 4/0x107:37x1041.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 13 completions over a 1.0 s window, the GPU ran 132.5 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 2 ms
+gpu-host: the frame hint: 13 frames in 1.01 s took 21.7 ms from swap to picture at the median (longest 29.0) against 6.25 ms; 32 threads
+gpu-host: the display: 13 frames to the app in 1.01 s (13 presents asked, 13 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: the session takes 32 of the 66 threads
+gpu-host: the GPU: 13093 backboardd: 19 command buffers in 1.02 s, 293.3 ms of the GPU's time (longest 18.3); posted 19 (276 KiB): 87 render passes, 1673 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 84 in 1.00 s, 4.2 ms here; 4/0:17x1.7ms 4/0x5:34x2.4ms 4/0x9:16x0.0ms 4/0x10c:17x0.0ms; asleep for completions: 4/0x107:53x956.1ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 16 completions over a 1.0 s window, the GPU ran 256.0 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 10 ms, p99 10 ms, max 10 ms, mean 4 ms
+gpu-host: the frame hint: 16 frames in 1.01 s took 28.4 ms from swap to picture at the median (longest 39.6) against 6.25 ms; 32 threads
+gpu-host: the display: 16 frames to the app in 1.01 s (16 presents asked, 16 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 13 command buffers in 1.07 s, 117.1 ms of the GPU's time (longest 24.0); posted 13 (99 KiB): 33 render passes, 581 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 44 in 1.00 s, 2.2 ms here; 4/0:11x1.2ms 4/0x5:11x0.9ms 4/0x9:11x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:35x962.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 56.7 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 1 ms
+gpu-host: the display: 11 frames to the app in 1.06 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 11 frames in 1.06 s took 10.0 ms from swap to picture at the median (longest 28.2) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 52 in 1.02 s, 2.4 ms here; 4/0:13x1.2ms 4/0x5:13x1.1ms 4/0x9:13x0.1ms 4/0x10c:13x0.0ms; asleep for completions: 4/0x107:42x984.3ms
+gpu-host: the GPU: 13093 backboardd: 14 command buffers in 1.00 s, 125.5 ms of the GPU's time (longest 18.9); posted 14 (115 KiB): 38 render passes, 678 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 15 completions over a 1.0 s window, the GPU ran 169.3 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 3 ms
+gpu-host: the frame hint: 15 frames in 1.04 s took 26.7 ms from swap to picture at the median (longest 31.9) against 6.25 ms; 32 threads
+gpu-host: the display: 15 frames to the app in 1.04 s (15 presents asked, 15 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 88 in 1.00 s, 5.5 ms here; 4/0:14x1.4ms 4/0x5:40x3.9ms 4/0x9:17x0.1ms 4/0x10c:17x0.1ms; asleep for completions: 4/0x107:54x946.1ms
+gpu-host: the GPU: 13093 backboardd: 19 command buffers in 1.04 s, 311.8 ms of the GPU's time (longest 23.7); posted 19 (289 KiB): 91 render passes, 1758 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 17 completions over a 1.0 s window, the GPU ran 283.1 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 4 ms
+gpu-host: the frame hint: 17 frames in 1.00 s took 28.7 ms from swap to picture at the median (longest 35.5) against 6.25 ms; 32 threads
+gpu-host: the display: 17 frames to the app in 1.00 s (17 presents asked, 17 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 58 in 1.03 s, 3.8 ms here; 4/0:12x1.5ms 4/0x5:21x2.2ms 4/0x9:13x0.1ms 4/0x10c:12x0.0ms; asleep for completions: 4/0x107:37x957.2ms
+gpu-host: the GPU: 13093 backboardd: 13 command buffers in 1.04 s, 149.8 ms of the GPU's time (longest 20.6); posted 13 (139 KiB): 45 render passes, 836 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 12 completions over a 1.1 s window, the GPU ran 115.4 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 1 ms
+gpu-host: the display: 12 frames to the app in 1.07 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 12 frames in 1.07 s took 25.2 ms from swap to picture at the median (longest 32.1) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 69 in 1.04 s, 4.4 ms here; 4/0:12x1.2ms 4/0x5:27x3.1ms 4/0x9:15x0.0ms 4/0x10c:15x0.0ms; asleep for completions: 4/0x107:47x957.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 17 completions over a 1.0 s window, the GPU ran 298.4 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 4 ms
+gpu-host: the GPU: 13093 backboardd: 18 command buffers in 1.03 s, 300.9 ms of the GPU's time (longest 23.7); posted 19 (276 KiB): 87 render passes, 1673 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 17 frames in 1.03 s took 30.0 ms from swap to picture at the median (longest 37.2) against 6.25 ms; 32 threads
+gpu-host: the display: 17 frames to the app in 1.03 s (17 presents asked, 17 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 104 in 1.00 s, 7.2 ms here; 4/0:17x1.7ms 4/0x5:49x5.4ms 4/0x9:19x0.1ms 4/0x10c:19x0.1ms; asleep for completions: 4/0x107:56x970.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 17 completions over a 1.1 s window, the GPU ran 285.5 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 3 ms
+gpu-host: the GPU: 13093 backboardd: 17 command buffers in 1.06 s, 285.5 ms of the GPU's time (longest 23.7); posted 16 (228 KiB): 72 render passes, 1382 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 17 frames to the app in 1.09 s (17 presents asked, 17 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the frame hint: 17 frames in 1.09 s took 28.7 ms from swap to picture at the median (longest 36.8) against 6.25 ms; 32 threads
+gpu-host: calls: 13093 backboardd: 37 in 1.00 s, 2.2 ms here; 4/0:10x1.2ms 4/0x5:6x0.9ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:33x1000.1ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 30.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms
+gpu-host: the frame hint: 11 frames in 1.08 s took 10.9 ms from swap to picture at the median (longest 16.3) against 6.25 ms; 32 threads
+gpu-host: the display: 11 frames to the app in 1.08 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 32.7 ms of the GPU's time (longest 2.9); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 30 in 1.00 s, 1.1 ms here; 4/0:10x1.0ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:30x978.0ms
+gpu-host: the frame hint: 10 frames in 1.00 s took 10.5 ms from swap to picture at the median (longest 14.3) against 6.25 ms; 32 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.6 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.00 s, 28.7 ms of the GPU's time (longest 2.8); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.2 ms here; 4/0:10x1.1ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:32x966.4ms
+gpu-host: the frame hint: 11 frames in 1.09 s took 10.1 ms from swap to picture at the median (longest 12.6) against 6.25 ms; 32 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 29.7 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.11 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 11 command buffers in 1.00 s, 29.8 ms of the GPU's time (longest 2.9); posted 11 (26 KiB): 11 render passes, 132 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.2 ms here; 4/0:11x1.1ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:30x970.8ms
+gpu-host: the frame hint: 10 frames in 1.01 s took 10.3 ms from swap to picture at the median (longest 16.2) against 6.25 ms; 32 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.7 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.09 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.05 s, 31.2 ms of the GPU's time (longest 2.9); posted 12 (28 KiB): 12 render passes, 144 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.3 ms here; 4/0:10x1.2ms 4/0x9:10x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:32x1057.9ms
+gpu-host: the frame hint: 10 frames in 1.00 s took 11.1 ms from swap to picture at the median (longest 14.7) against 6.25 ms; 32 threads
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 30.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 13093 backboardd: 31 in 1.00 s, 1.1 ms here; 4/0:10x1.0ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:32x979.0ms
+gpu-host: the GPU: 13093 backboardd: 12 command buffers in 1.10 s, 32.2 ms of the GPU's time (longest 2.9); posted 12 (28 KiB): 12 render passes, 146 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the frame hint: 11 frames in 1.10 s took 10.0 ms from swap to picture at the median (longest 11.6) against 6.25 ms; 32 threads
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 13093 backboardd: 11 completions over a 1.1 s window, the GPU ran 28.2 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 1 ms

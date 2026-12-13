@@ -1,0 +1,17 @@
+gpu-host: the display: the app shows it
+reims-vgpu: Mali-G715-Immortalis MC11: the device is below the runtime's floor: it lacks VkPhysicalDeviceFeatures.shaderInt64
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (Mali-G715-Immortalis MC11: the device is below the runtime's floor: it lacks VkPhysicalDeviceFeatures.shaderInt64); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-refused-no-device 1
+gpu-host: Vulkan through the driver in /data/app/[iDroid]/lib/arm64/
+libidroid_vulkan: the driver /data/app/[iDroid]/lib/arm64/libvulkan_freedreno.so
+reims-vgpu: the loader lists no physical device
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (the loader lists no physical device); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-refused-no-device 1

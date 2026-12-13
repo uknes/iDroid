@@ -1,0 +1,3 @@
+Exit status: 1
+libidroid_vulkan: requested driver [iDroid isolated directory]/libvulkan_panfrost.so could not be loaded
+No vkCreateInstance

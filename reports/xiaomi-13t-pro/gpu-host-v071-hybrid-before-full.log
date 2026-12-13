@@ -1,0 +1,5 @@
+gpu-host: Vulkan through the driver in [iDroid data]/files/dev/xiaomi-app-panvk-1797173997224084900/
+libidroid_vulkan: the driver [iDroid data]/files/dev/xiaomi-app-panvk-1797173997224084900/libvulkan_panfrost.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+gpu-host: listening on @dev.idroid.panel.gpu
+reims-vgpu: rt-diag memory: 0 textures cleared (0 MiB); Private 32 MiB allocated, 16 MiB idle; 6 blocks

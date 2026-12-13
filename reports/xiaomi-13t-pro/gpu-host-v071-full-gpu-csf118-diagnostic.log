@@ -1,0 +1,13 @@
+gpu-host: Vulkan through the driver in [iDroid data]/files/dev/xiaomi-final-panvk-1797174908247821100/
+libidroid_vulkan: the driver [iDroid data]/files/dev/xiaomi-final-panvk-1797174908247821100/libvulkan_panfrost.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+reims-vgpu: rt-diag memory: 0 textures cleared (0 MiB); Private 32 MiB allocated, 16 MiB idle; 6 blocks
+gpu-host: listening on @dev.idroid.panel.gpu
+gpu-host: the GPU: 13093 backboardd: 6 command buffers in 1.06 s, 7.2 ms of the GPU's time (longest 5.4); posted 5 (0 KiB): 0 render passes, 0 draws, 5 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 3 frames to the app in 1.18 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 13093 backboardd: 4 command buffers in 3.23 s, 17.5 ms of the GPU's time (longest 5.8); posted 3 (3 KiB): 3 render passes, 9 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 1 frames to the app in 2.30 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+reims-vgpu: imageblockSampleLength: metal2vulkan-runtime refused it (the state's imageblock length is not measured against Metal's; Unsupported(ImageblockLength)); the first of ImageblockLength (rt-refused-imageblock-length)
+reims-vgpu: imageblockSampleLength: metal2vulkan-runtime refused it (the state's imageblock length is not measured against Metal's); refused (rt-refused-imageblock-length), the first of its kind
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime refused it (the translator refused the feature Format, needing NotImplemented, at the color attachment 0, attachment format 546); refused (rt-refused-translation), the first of its kind; vertex 6da9637a8315260a.metallib #1 vertexTransform_1_Pixel, fragment 6da9637a8315260a.metallib #6 fragmentTransformYUV
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime refused it (the translator refused the feature Format, needing NotImplemented, at the color attachment 0, attachment format 546); the first of Translation-Format (rt-refused-translation); vertex 6da9637a8315260a.metallib #1 vertexTransform_1_Pixel, fragment 6da9637a8315260a.metallib #6 fragmentTransformYUV

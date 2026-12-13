@@ -1,0 +1,11 @@
+gpu-host: Vulkan through the driver in [iDroid data]/files/dev/xiaomi-app-panvk-1797173997224084900/
+libidroid_vulkan: the driver [iDroid data]/files/dev/xiaomi-app-panvk-1797173997224084900/libvulkan_panfrost.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+gpu-host: the GPU: 28239 cameracaptured: 19 command buffers in 1.03 s, 7.5 ms of the GPU's time (longest 0.5); posted 17 (3 KiB): 0 render passes, 0 draws, 15 blit and 2 compute encoders, 2 dispatches
+gpu-host: the GPU: 28239 cameracaptured: 23 command buffers in 1.07 s, 19.4 ms of the GPU's time (longest 13.5); posted 21 (105 KiB): 0 render passes, 0 draws, 15 blit and 1 compute encoders, 431 dispatches
+gpu-host: the GPU: 28239 cameracaptured: 4 command buffers in 1.09 s, 2.2 ms of the GPU's time (longest 1.4); posted 4 (0 KiB): 0 render passes, 0 draws, 3 blit and 0 compute encoders, 0 dispatches
+gpu-host: the GPU: 28239 cameracaptured: 72 command buffers in 1.04 s, 131.1 ms of the GPU's time (longest 12.1); posted 62 (52 KiB): 0 render passes, 0 draws, 37 blit and 73 compute encoders, 210 dispatches
+gpu-host: the GPU: 28239 cameracaptured: 102 command buffers in 1.00 s, 166.2 ms of the GPU's time (longest 10.6); posted 82 (66 KiB): 0 render passes, 0 draws, 51 blit and 91 compute encoders, 262 dispatches
+gpu-host: the GPU: 28239 cameracaptured: 94 command buffers in 1.00 s, 153.7 ms of the GPU's time (longest 11.4); posted 76 (60 KiB): 0 render passes, 0 draws, 47 blit and 83 compute encoders, 238 dispatches
+gpu-host: the GPU: 28239 cameracaptured: 94 command buffers in 1.02 s, 164.9 ms of the GPU's time (longest 11.1); posted 76 (63 KiB): 0 render passes, 0 draws, 47 blit and 89 compute encoders, 254 dispatches
+gpu-host: the GPU: 28239 cameracaptured: 82 command buffers in 1.08 s, 136.9 ms of the GPU's time (longest 11.9); posted 66 (53 KiB): 0 render passes, 0 draws, 40 blit and 74 compute encoders, 214 dispatches

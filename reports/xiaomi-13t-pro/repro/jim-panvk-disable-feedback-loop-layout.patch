@@ -1,0 +1,15 @@
+diff --git a/src/panfrost/vulkan/panvk_vX_physical_device.c b/src/panfrost/vulkan/panvk_vX_physical_device.c
+index e789b80..23b22fa 100644
+--- a/src/panfrost/vulkan/panvk_vX_physical_device.c
++++ b/src/panfrost/vulkan/panvk_vX_physical_device.c
+@@ -147,8 +147,8 @@ panvk_per_arch(get_physical_device_extensions)(
+       .KHR_workgroup_memory_explicit_layout = true,
+       .KHR_zero_initialize_workgroup_memory = true,
+       .EXT_4444_formats = true,
+-      .EXT_attachment_feedback_loop_dynamic_state = true,
+-      .EXT_attachment_feedback_loop_layout = true,
++      .EXT_attachment_feedback_loop_dynamic_state = false,
++      .EXT_attachment_feedback_loop_layout = false,
+       .EXT_border_color_swizzle = true,
+       .EXT_buffer_device_address = true,
+       .EXT_calibrated_timestamps =

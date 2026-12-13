@@ -1,0 +1,47 @@
+{
+  "device": "Xiaomi 13T Pro (23078PND5G, MT6985, Mali-G715 Immortalis MC11)",
+  "release": "iDroid 0.7.1",
+  "displayRefreshHz": 120.0,
+  "hybridBaseline": {
+    "mode": "Zenithblue PanVK v26.3.1 for guest apps, CPU compositor",
+    "settingsScroll": {
+      "framesReturned": 43,
+      "p50Ms": 49.7,
+      "p95Ms": 82.82,
+      "meanActiveFps": 18.17,
+      "peakInstantaneousFps": 60.35
+    }
+  },
+  "fullGpuE4": {
+    "mode": "Source-built JimVulkan PanVK 27.0.0-devel (58f2c55854) + CSF 1.18 patch + own-inputs VkRenderPass (E4) + MESA_GRALLOC_LINEAR=1",
+    "driverSha256": "3f5649beea4f39f1eff18c0acadd5ffc46df5683294f1e3ed96eb32f5f812c64",
+    "surfaceFlingerHomeSwipes": {
+      "layer": "iDroid panel#44398",
+      "totalActiveFrames": 77,
+      "animationFramesUnder60ms": 67,
+      "animationMeanMs": 21.28,
+      "animationMeanFps": 47.0,
+      "animationP50Ms": 16.58,
+      "animationP50Fps": 60.3,
+      "animationP95Ms": 49.72,
+      "animationMinMs": 8.26,
+      "idleClockTickFrames": 10
+    },
+    "hostDisplayDeliveryPeak": {
+      "buffersPerSecondRange": [81, 108],
+      "droppedFrames": 0
+    },
+    "visualCorrectness": {
+      "wsiRegressionPassed": "12/12",
+      "redOnlyFrames": "0/74",
+      "backboarddTwoPlaneBlendRefusals": 0,
+      "notesWidgetHeaderClean": true,
+      "liquidGlassBlurClean": true
+    },
+    "thermal": {
+      "gpuTempC": 58.94,
+      "cpuTempC": 59.06,
+      "thermalStatus": 0
+    }
+  }
+}

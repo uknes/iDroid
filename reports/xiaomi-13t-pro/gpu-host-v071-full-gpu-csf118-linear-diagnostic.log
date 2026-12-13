@@ -1,0 +1,18 @@
+gpu-host: Vulkan through the driver in [iDroid data]/files/dev/xiaomi-final-panvk-1797175190341877100/
+libidroid_vulkan: the driver [iDroid data]/files/dev/xiaomi-final-panvk-1797175190341877100/libvulkan_panfrost.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+gpu-host: listening on @dev.idroid.panel.gpu
+reims-vgpu: rt-diag memory: 0 textures cleared (0 MiB); Private 32 MiB allocated, 16 MiB idle; 6 blocks
+gpu-host: the GPU: 18680 backboardd: 9 command buffers in 1.76 s, 19.0 ms of the GPU's time (longest 5.7); posted 7 (3 KiB): 2 render passes, 6 draws, 5 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 3 frames to the app in 1.04 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 1 frames to the app in 1.92 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+reims-vgpu: imageblockSampleLength: metal2vulkan-runtime refused it (the state's imageblock length is not measured against Metal's; Unsupported(ImageblockLength)); the first of ImageblockLength (rt-refused-imageblock-length)
+reims-vgpu: imageblockSampleLength: metal2vulkan-runtime refused it (the state's imageblock length is not measured against Metal's); refused (rt-refused-imageblock-length), the first of its kind
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime refused it (the translator refused the feature Format, needing NotImplemented, at the color attachment 0, attachment format 546); refused (rt-refused-translation), the first of its kind; vertex 6da9637a8315260a.metallib #1 vertexTransform_1_Pixel, fragment 6da9637a8315260a.metallib #6 fragmentTransformYUV
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime refused it (the translator refused the feature Format, needing NotImplemented, at the color attachment 0, attachment format 546); the first of Translation-Format (rt-refused-translation); vertex 6da9637a8315260a.metallib #1 vertexTransform_1_Pixel, fragment 6da9637a8315260a.metallib #6 fragmentTransformYUV
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime refused it (the translator refused the feature ArgumentBufferTextures, needing NotImplemented); the first of Translation-ArgumentBufferTextures (rt-refused-translation); kernel 1562c98cc09369d0.metallib #157 StyleEngine::Apply
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime refused it (the translator refused the feature ThreadgroupMemorySize, needing AnyOf([[Limit { limit: MaxComputeSharedMemorySize, required: 33408, available: 32768 }]])); the first of Translation-ThreadgroupMemorySize (rt-refused-translation); kernel 2b8b1db95813f4fa.metallib #135 H13FastBayerProc::generateImbMapPerThreadgroup
+gpu-host: the GPU: 18680 backboardd: 2 command buffers in 8.81 s, 13.8 ms of the GPU's time (longest 8.0); posted 4 (5 KiB): 4 render passes, 21 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 1 frames to the app in 8.82 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 18680 backboardd: 51 command buffers in 1.01 s, 174.7 ms of the GPU's time (longest 11.6); posted 49 (31 KiB): 18 render passes, 104 draws, 31 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 20 frames to the app in 1.24 s (20 presents asked, 20 released, 0 dropped, 0 waits for release, 2 held)

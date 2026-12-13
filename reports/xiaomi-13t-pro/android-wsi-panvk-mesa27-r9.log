@@ -1,0 +1,4 @@
+Exit status: 1
+libidroid_vulkan: the driver [iDroid isolated directory]/libvulkan_panfrost.so
+libidroid_vulkan: device Mali-G715-Immortalis MC11, driver Mali-G715-Immortalis MC11 (id 9)
+libidroid_vulkan: requested PanVK was not identified; refusing this driver

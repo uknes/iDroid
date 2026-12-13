@@ -1,0 +1,5 @@
+Exit status: 0
+libidroid_vulkan: the driver [iDroid isolated directory]/libvulkan_panfrost.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+{"device":"Mali-G715-Immortalis MC11","driverID":20,"driver":"panvk","driverInfo":"Mesa 26.3.0-devel (git-795ca7ff3e, p0175, 2026-10-31)","apiVersion":4211051,"shaderInt64":1,"bufferDeviceAddress":1,"subgroupSize":16}
+{"logicalDevice":"created"}

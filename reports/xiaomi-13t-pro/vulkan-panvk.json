@@ -1,0 +1,34 @@
+{
+  "driverAsset": "panvk-kbase-v26.3.1",
+  "assetSha256": "62c2b3f98ca987d5ab50b6f01e2d2c1c5b3ee995fe93666aa5da9415f65c3348",
+  "context": "iDroid app UID via adb run-as",
+  "scopes": [
+    "driver identity",
+    "queried Vulkan features",
+    "logical device",
+    "64-bit buffer address compute readback"
+  ],
+  "device": {
+    "device": "Mali-G715-Immortalis MC11",
+    "driverID": 20,
+    "driver": "panvk",
+    "driverInfo": "Mesa 26.3.0-devel (git-795ca7ff3e, p0175, 2026-10-31)",
+    "apiVersion": 4211051,
+    "shaderInt64": 1,
+    "bufferDeviceAddress": 1,
+    "subgroupSize": 16
+  },
+  "runtime": [
+    {
+      "logicalDevice": "created"
+    },
+    {
+      "bdaCompute": "passed",
+      "bytesAllocated": 64,
+      "memoryType": 1,
+      "expected": "0x8b45de96523c9eef",
+      "observed": "0x8b45de96523c9eef",
+      "sentinelPreserved": true
+    }
+  ]
+}

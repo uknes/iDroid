@@ -49,15 +49,7 @@ final class Gpu {
         return Build.VERSION.SDK_INT >= 30;
     }
 
-    /**
-     * Mesa's Turnip and what loads it (scripts/build-gpu.sh driver; gpu/README.md), where the
-     * package carries them: the driver the host takes, through libidroid_vulkan.so and
-     * libadrenotools (gpu-host --driver), where the device's own is below metal2vulkan's floor,
-     * as Qualcomm's for the Adreno 740 is (no shaderInt64).
-     */
-    static final String TURNIP = "libvulkan_freedreno.so";
-    private static final String SHIM = "libidroid_vulkan.so";
-    /** Beside the root: the driver the last host that took a device had, "turnip" or "system". */
+    /** Beside the root: the driver the last host that took a device had. */
     private static final String DRIVER = "gpu-driver";
 
     enum TurnipMode {
@@ -90,7 +82,7 @@ final class Gpu {
      * Starts the host and returns ikernel's options for a boot that draws with it; none
      * where there is no host to start (a package built without it, a file `no-gpu` beside
      * the root, a GPU the library does not take): iOS then draws on the CPU. The driver the
-     * last boot's host had is tried first, then the other, where the package carries Turnip.
+     * last boot's host had is tried first, then the other drivers the package carries.
      * A watch's system asks less of a GPU than a phone's: where no driver's device is over
      * metal2vulkan's floor, its host is tried once more under the small floor (floor.rs,
      * `small`: ARM's Mali-G78 is over that one), and then draws for the apps alone, the window
@@ -113,13 +105,14 @@ final class Gpu {
                         && new File(bundleDst, "Contents/MacOS/reims-graphics").exists();
                 if (!hasMacBundle) return Collections.emptyList();
             }
-            List<Boolean> order = drivers(c, home);
+            List<GpuDriver> order = drivers(c, home, device);
             log.delete();
             boolean watch = device == Device.WATCH;
             boolean stuck = false;
             for (int pass = 0; pass < (watch ? 2 : 1) && !stuck; pass++)
-            for (boolean turnip : order) {
+            for (GpuDriver driver : order) {
                 boolean small = pass == 1;
+                boolean cpuCompositor = driver.needsCpuCompositor();
                 // The frames go to this app's window through the relay the package carries for a
                 // host of another user (the development boot's): for this one it only connects.
                 // For debugging, a file gpu-host.args beside the root, one argument a line: the
@@ -127,7 +120,7 @@ final class Gpu {
                 // the driver's, so that they can change them.
                 List<String> cmd = new ArrayList<>();
                 cmd.add(host.getPath());
-                cmd.addAll(driver(c, turnip));
+                cmd.addAll(driverOptions(c, libs, driver));
                 List<String> flags = Kernel.lines(new File(home, "gpu-host.args"));
                 if (flags.isEmpty()) cmd.add("-v"); else cmd.addAll(flags);
                 // The pictures are the guest's panel (--mode): the app lays the panel out by
@@ -143,20 +136,22 @@ final class Gpu {
                     if (panel != null)
                         Collections.addAll(cmd, "--mode", panel[0] + "x" + panel[1]);
                 }
-                Collections.addAll(cmd, "--display", libs + "/libidroidrelay.so", SOCKET);
+                if (!cpuCompositor) Collections.addAll(cmd, "--display", libs + "/libidroidrelay.so");
+                cmd.add(SOCKET);
                 long from = log.length();
                 Process p = launch(cmd, dir, log, small);
                 // It listens once it has its device: a moment where there is one.
                 if (listens(p, log, from, SOCKET)) {
-                    Log.i(TAG, "the GPU's host is up (" + (turnip ? "Turnip" : "the device's driver")
-                            + (small ? ", for the apps alone" : "") + ")");
-                    remember(c, home, turnip);
+                    Log.i(TAG, "the GPU's host is up (" + driver.label
+                            + (small || cpuCompositor ? ", for the apps alone" : "") + ")");
+                    remember(c, home, driver);
                     List<String> o = options(c, home);
-                    if (small) Collections.addAll(o, "--gpu-not", "backboardd");
+                    if (small || cpuCompositor)
+                        Collections.addAll(o, "--gpu-not", device == Device.MAC ? "WindowServer" : "backboardd");
                     return o;
                 }
                 boolean ended = end(p);
-                Log.w(TAG, "the GPU's host did not start with " + (turnip ? "Turnip" : "the device's driver"));
+                Log.w(TAG, "the GPU's host did not start with " + driver.label);
                 // One that has not ended may still hold the socket: no other is tried.
                 if (!ended) { stuck = true; break; }
             }
@@ -173,33 +168,36 @@ final class Gpu {
     /**
      * Can this device's GPU draw for iOS? The host is started as a boot starts it (without
      * the display, on a socket of its own) and asked nothing: it listens once the library
-     * has taken the device. With the device's driver, then with Turnip where the package
-     * carries it. A few seconds; not on the main thread.
+     * has taken the device. Tries the system driver and any alternatives the package carries.
+     * A few seconds; not on the main thread.
      */
     static Probe probe(Context c) {
         if (!supportsHost()) return Probe.NO_HOST;
-        File host = new File(c.getApplicationInfo().nativeLibraryDir, HOST);
+        String libs = c.getApplicationInfo().nativeLibraryDir;
+        File host = new File(libs, HOST);
         if (!host.exists()) return Probe.NO_HOST;
         File home = Kernel.home(c);
         File dir = new File(home, "gpu"), log = new File(home, "gpu-probe.log");
         new File(dir, "tmp").mkdirs();
         log.delete();
         try {
-            boolean watch = Device.current(c) == Device.WATCH;
+            Device device = Device.current(c);
+            boolean watch = device == Device.WATCH;
+            List<GpuDriver> order = drivers(c, null, device);
             boolean stuck = false;
             for (int pass = 0; pass < (watch ? 2 : 1) && !stuck; pass++)
-            for (boolean turnip : drivers(c, null)) {
+            for (GpuDriver driver : order) {
                 List<String> cmd = new ArrayList<>();
                 cmd.add(host.getPath());
-                cmd.addAll(driver(c, turnip));
+                cmd.addAll(driverOptions(c, libs, driver));
                 Collections.addAll(cmd, "-v", SOCKET + "-probe");
                 long from = log.length();
                 Process p = launch(cmd, dir, log, pass == 1);
                 boolean up = listens(p, log, from, SOCKET + "-probe");
                 boolean ended = end(p);
                 if (up) {
-                    remember(c, home, turnip);
-                    return pass == 1 ? Probe.APPS : Probe.YES;
+                    remember(c, home, driver);
+                    return pass == 1 || driver.needsCpuCompositor() ? Probe.APPS : Probe.YES;
                 }
                 if (!ended) { stuck = true; break; }
             }
@@ -210,20 +208,13 @@ final class Gpu {
         return Probe.REFUSED;
     }
 
-    /**
-     * The drivers to try, in order: false for the device's own, true for Turnip. Turnip only
-     * where the package carries it; first if it worked last or macOS lost the system GPU early, with
-     * this package and this system (`home`'s record, stamped: an update of either can change
-     * which driver takes the device, the device's own first again then; none given: the device's
-     * own first).
-     */
-    private static List<Boolean> drivers(Context c, File home) {
-        boolean carried = carriesTurnip(c);
-        boolean preferTurnip = carried && home != null && preferTurnip(home, stamp(c), Device.current(c));
-        List<Boolean> order = new ArrayList<>();
-        order.add(preferTurnip);
-        if (carried) order.add(!preferTurnip);
-        return order;
+    private static List<GpuDriver> drivers(Context c, File home, Device device) {
+        File libs = new File(c.getApplicationInfo().nativeLibraryDir);
+        List<String> record = home == null ? Collections.emptyList() : Kernel.lines(new File(home, DRIVER));
+        String stamp = stamp(c);
+        boolean preferTurnip = home != null && GpuDriver.TURNIP.packagedIn(libs)
+                && preferTurnip(home, stamp, device);
+        return GpuDriver.order(libs, record, stamp, preferTurnip);
     }
 
     static boolean preferTurnip(File home, String stamp, Device device) {
@@ -236,29 +227,20 @@ final class Gpu {
     }
 
     static boolean carriesTurnip(Context c) {
-        File libs = new File(c.getApplicationInfo().nativeLibraryDir);
-        return new File(libs, TURNIP).exists() && new File(libs, SHIM).exists();
+        return GpuDriver.TURNIP.packagedIn(new File(c.getApplicationInfo().nativeLibraryDir));
     }
 
-    /**
-     * The host's options for a driver: none for the device's own; for Turnip, --driver and the
-     * selected mode. By default its buffers are uncompressed (TU_DEBUG=noubwc). With UBWC,
-     * both drivers must set TP_UBWC_FLAG_HINT alike. Where they differ, SurfaceFlinger can show
-     * diamond-shaped black dots (docs/gpu/adreno-740-turnip.md). gpu-host.args comes after these
-     * options and can override them for debugging.
-     */
-    private static List<String> driver(Context c, boolean turnip) {
-        List<String> o = new ArrayList<>();
-        if (!turnip) return o;
-        for (String env : TurnipMode.current(c).env) Collections.addAll(o, "--env", env);
-        Collections.addAll(o, "--driver", c.getApplicationInfo().nativeLibraryDir);
-        return o;
+    private static List<String> driverOptions(Context c, String libs, GpuDriver driver) {
+        // The default Turnip mode leaves buffers uncompressed. UBWC requires both drivers
+        // to agree on TP_UBWC_FLAG_HINT (docs/gpu/adreno-740-turnip.md).
+        return driver == GpuDriver.TURNIP
+                ? driver.options(libs, TurnipMode.current(c).env) : driver.options(libs);
     }
 
     /** Records the driver that took the device, with this package's and this system's stamp. */
-    private static void remember(Context c, File home, boolean turnip) {
+    private static void remember(Context c, File home, GpuDriver driver) {
         if (home == null) return;
-        String record = (turnip ? "turnip" : "system") + "\n" + stamp(c) + "\n";
+        String record = driver.id + "\n" + stamp(c) + "\n";
         try (OutputStream out = new FileOutputStream(new File(home, DRIVER))) {
             out.write(record.getBytes(java.nio.charset.StandardCharsets.UTF_8));
         } catch (IOException e) {

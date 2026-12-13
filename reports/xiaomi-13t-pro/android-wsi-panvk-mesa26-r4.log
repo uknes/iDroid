@@ -1,0 +1,3 @@
+Exit status: 1
+libidroid_vulkan: the driver [iDroid isolated directory]/libvulkan_panfrost.so
+libidroid_vulkan: requested PanVK was not identified; refusing this driver

@@ -18,6 +18,7 @@
 #           ../lib, and beside the host, where an app's package has it).
 #   record  record-device (gpu/record), which writes the record of a device's answers that
 #           ikernel --gpu-record reads: build/gpu/host/bin/record-device.
+#   shim    the alternate Vulkan driver loader and its hooks, in build/gpu/driver/.
 #   driver  what gpu-host --driver takes, where the device's own driver is below metal2vulkan's
 #           floor (Qualcomm's for the Adreno 740: no shaderInt64): Mesa's Turnip built for Android
 #           on KGSL, libidroid_vulkan.so (gpu/host/vulkan_shim.c) and libadrenotools' hooks, in
@@ -170,7 +171,7 @@ logged() {
     }
 }
 
-build_driver() {
+build_driver_shim() {
     local D=$GPU_OUT/driver A=$GPU_OUT/adrenotools
     mkdir -p "$D"
     logged "$A-cmake.log" cmake -S "$GPU_SRC/libadrenotools" -B "$A" -G Ninja -DCMAKE_BUILD_TYPE=Release \
@@ -189,6 +190,15 @@ build_driver() {
         -Wl,--exclude-libs,ALL "$A/libadrenotools.a" "$A/lib/linkernsbypass/liblinkernsbypass.a" \
         -landroid -ldl -llog -static-libstdc++
     "$NDK_BIN/llvm-strip" -o "$D/libidroid_vulkan.so" "$A/libidroid_vulkan.so"
+    {
+        echo "== libadrenotools"; cat "$GPU_SRC/libadrenotools/LICENSE"; echo
+        echo "== linkernsbypass (libadrenotools)"; cat "$GPU_SRC/libadrenotools/lib/linkernsbypass/LICENSE"; echo
+    } > "$D/SHIM-LICENSES.txt"
+}
+
+build_driver() {
+    local D=$GPU_OUT/driver
+    build_driver_shim
     if [ -n "${TURNIP:-}" ]; then
         if [ ! -s "${TURNIP_NOTICES:-}" ]; then
             echo "TURNIP=$TURNIP needs TURNIP_NOTICES=FILE: its Mesa, and the copyright notices and terms of what is built into it" >&2
@@ -207,8 +217,7 @@ build_driver() {
             cat "$GPU_SRC/mesa/docs/license.rst"; echo
             turnip_notices
         fi
-        echo "== libadrenotools"; cat "$GPU_SRC/libadrenotools/LICENSE"; echo
-        echo "== linkernsbypass (libadrenotools)"; cat "$GPU_SRC/libadrenotools/lib/linkernsbypass/LICENSE"; echo
+        cat "$D/SHIM-LICENSES.txt"
     } > "$D/LICENSES.txt"
     echo "built $D"
 }
@@ -290,8 +299,9 @@ for part in "$@"; do
         bundle) build_bundle ;;
         host) build_host ;;
         record) build_record ;;
+        shim) build_driver_shim ;;
         driver) build_driver ;;
-        *) echo "build-gpu.sh: no part '$part' (lib, bundle, host, record, driver)" >&2; exit 2 ;;
+        *) echo "build-gpu.sh: no part '$part' (lib, bundle, host, record, shim, driver)" >&2; exit 2 ;;
     esac
 done
 
