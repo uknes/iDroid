@@ -91,6 +91,9 @@ jobs:
           javac --release 8 -Xlint:all -Xlint:-options -d build/host/java-classes \
             app/src/dev/idroid/panel/TorchLinkState.java tests/host/TorchLinkTest.java
           java -cp build/host/java-classes dev.idroid.panel.TorchLinkTest
+          javac --release 8 -Xlint:all -Xlint:-options -Werror -d build/host/java-classes \
+            app/src/dev/idroid/panel/DefaultNetworkState.java tests/host/DefaultNetworkStateTest.java
+          java -cp build/host/java-classes dev.idroid.panel.DefaultNetworkStateTest
           javac --release 8 -Xlint:all -Xlint:-options -d build/host/java-classes \
             app/src/dev/idroid/panel/IpaSpace.java tests/host/IpaSpaceTest.java
           java -cp build/host/java-classes dev.idroid.panel.IpaSpaceTest

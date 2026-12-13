@@ -88,3 +88,24 @@ certification is obtained.
 Current status: source authored and reviewed; iOS SDK build, on-device
 runtime validation, account authentication and application downloads are
 not yet verified. No changes to production code or Apple firmware.
+
+## Android network lifecycle hardening
+
+The previous NetworkLink implementation sampled the default network before
+registering its callback; a failed registration could leave that snapshot
+published indefinitely. Link-property callbacks also unconditionally selected
+their network instead of tracking the currently available default. The revised
+bridge clears stale route and DNS state before registration, follows ordered
+onAvailable/onLinkPropertiesChanged/onLost callbacks, rejects properties and
+loss events for a superseded network, and preserves existing Private DNS policy.
+This assumes the API 26+ default-network callback ordering; iDroid's minimum
+Android version is newer. A handover may briefly publish an empty snapshot
+until the new properties arrive.
+
+DefaultNetworkStateTest exercises initial, duplicate, superseded, disconnected
+and reconnected networks with 15 assertions. The exact host-test sources were
+compiled with javac --release 8 -Xlint:all -Xlint:-options -Werror and passed
+locally. The workflow includes the test. The Android integration and guest
+network handover still require device validation. This is a preventive network
+compatibility fix, not a demonstrated cause or fix for Apple Account sign-in.
+No changes to Apple services, firmware, authentication or authorization.

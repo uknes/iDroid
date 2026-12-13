@@ -24,7 +24,7 @@ import java.nio.charset.StandardCharsets;
 final class NetworkLink extends ConnectivityManager.NetworkCallback {
     private static NetworkLink current;
     private final File file;
-    private Network active;
+    private final DefaultNetworkState<Network> state = new DefaultNetworkState<>();
 
     private NetworkLink(File home) {
         file = new File(home, "network-v4");
@@ -32,32 +32,43 @@ final class NetworkLink extends ConnectivityManager.NetworkCallback {
 
     static synchronized void start(Context context, File home) {
         ConnectivityManager cm = context.getApplicationContext().getSystemService(ConnectivityManager.class);
-        if (cm == null || (current != null && current.file.getParentFile().equals(home))) return;
+        if (current != null && current.file.getParentFile().equals(home)) return;
+        NetworkLink previous = current;
+        current = null;
+        NetworkLink next = new NetworkLink(home);
+        // Do not reuse a snapshot from a previous app process or network. On API 26+
+        // onAvailable is followed by onLinkPropertiesChanged for the default network.
+        next.write(null);
+        if (cm == null) return;
         try {
-            if (current != null) cm.unregisterNetworkCallback(current);
-            current = new NetworkLink(home);
-            current.active = cm.getActiveNetwork();
-            current.write(current.active == null ? null : cm.getLinkProperties(current.active));
-            cm.registerDefaultNetworkCallback(current);
+            if (previous != null) cm.unregisterNetworkCallback(previous);
+        } catch (RuntimeException e) {
+            Log.w("iDroid", "Cannot unregister previous default network callback", e);
+        }
+        current = next;
+        try {
+            cm.registerDefaultNetworkCallback(next);
         } catch (RuntimeException e) {
             current = null;
             Log.w("iDroid", "Default network unavailable", e);
         }
     }
 
+    @Override public void onAvailable(Network network) {
+        synchronized (NetworkLink.class) {
+            if (current == this && state.available(network)) write(null);
+        }
+    }
+
     @Override public void onLinkPropertiesChanged(Network network, LinkProperties properties) {
         synchronized (NetworkLink.class) {
-            if (current != this) return;
-            active = network;
-            write(properties);
+            if (current == this && state.accepts(network)) write(properties);
         }
     }
 
     @Override public void onLost(Network network) {
         synchronized (NetworkLink.class) {
-            if (current != this || !network.equals(active)) return;
-            active = null;
-            write(null);
+            if (current == this && state.lost(network)) write(null);
         }
     }
 
