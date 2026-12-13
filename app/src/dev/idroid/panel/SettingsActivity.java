@@ -211,15 +211,24 @@ public final class SettingsActivity extends Activity {
         }
         if (Device.current(this) == Device.PHONE) {
             android.content.SharedPreferences prefs = getSharedPreferences(PhoneDisplay.PREFS, MODE_PRIVATE);
+            boolean nativeAspect = prefs.getBoolean(PhoneDisplay.NATIVE_ASPECT, false);
+            int[] screen = nativeAspect ? PhoneDisplay.screenSize(this) : new int[]{0, 0};
             PhoneDisplay display = new PhoneDisplay(prefs.getInt(PhoneDisplay.WIDTH, 390),
-                    prefs.getInt(PhoneDisplay.SCALE, 3));
-            LinearLayout screen = group(getString(R.string.phone_display));
-            row(screen, getString(R.string.phone_zoom), getString(R.string.phone_points, display.points),
+                    prefs.getInt(PhoneDisplay.SCALE, 3), false, nativeAspect, screen[0], screen[1]);
+            LinearLayout screenGroup = group(getString(R.string.phone_display));
+            row(screenGroup, getString(R.string.phone_zoom), getString(R.string.phone_points, display.points),
                     v -> chooseDisplay(prefs, display, true));
-            row(screen, getString(R.string.phone_quality), qualityLabel(display),
+            row(screenGroup, getString(R.string.phone_quality), qualityLabel(display),
                     v -> chooseDisplay(prefs, display, false));
+            ui.switchRow(screenGroup, getString(R.string.phone_native_aspect),
+                    getString(R.string.phone_native_aspect_detail), nativeAspect,
+                    (button, checked) -> {
+                        prefs.edit().putBoolean(PhoneDisplay.NATIVE_ASPECT, checked).apply();
+                        hint = getString(R.string.phone_next_boot);
+                        button.post(this::render);
+                    });
             // The default is worth knowing only while these still are; a choice just made says what it takes.
-            ui.footer(screen, hint != null ? hint : getString(R.string.display_next_boot));
+            ui.footer(screenGroup, hint != null ? hint : getString(R.string.display_next_boot));
         }
         g = group(getString(R.string.panel_brightness));
         android.widget.SeekBar brightness = new android.widget.SeekBar(this);
@@ -329,11 +338,13 @@ public final class SettingsActivity extends Activity {
         int[] choices = zoom ? PhoneDisplay.WIDTHS : new int[]{2, 3, PhoneDisplay.AUTO};
         String[] labels = new String[choices.length];
         int checked = 0;
+        boolean nativeAspect = prefs.getBoolean(PhoneDisplay.NATIVE_ASPECT, false);
+        int[] screen = nativeAspect ? PhoneDisplay.screenSize(this) : new int[]{0, 0};
         for (int i = 0; i < choices.length; i++) {
             int n = choices[i];
             if (n == (zoom ? current.points : current.quality)) checked = i;
             labels[i] = zoom ? getString(R.string.phone_points, n)
-                    : qualityLabel(new PhoneDisplay(current.points, n));
+                    : qualityLabel(new PhoneDisplay(current.points, n, false, nativeAspect, screen[0], screen[1]));
         }
         ui.choose(getString(zoom ? R.string.phone_zoom : R.string.phone_quality), labels, checked, which -> {
             prefs.edit().putInt(zoom ? PhoneDisplay.WIDTH : PhoneDisplay.SCALE, choices[which]).apply();

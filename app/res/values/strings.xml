@@ -246,4 +246,6 @@
     <string name="running_channel">System running</string>
     <string name="running_title">iOS is running</string>
     <string name="running_text">Kept running in the background, so its notifications and timers go on.</string>
+    <string name="phone_native_aspect">Match screen aspect ratio</string>
+    <string name="phone_native_aspect_detail">Fill taller screens without black bars</string>
 </resources>
