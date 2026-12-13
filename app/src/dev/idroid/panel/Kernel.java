@@ -83,9 +83,12 @@ final class Kernel {
             int quality = prefs.getInt(PhoneDisplay.SCALE, 3);
             // 只在启动时读取一次，保证内核与 GPU 使用同一个分辨率。
             PowerManager power = quality == PhoneDisplay.AUTO ? c.getSystemService(PowerManager.class) : null;
+            boolean nativeAspect = prefs.getBoolean(PhoneDisplay.NATIVE_ASPECT, false);
+            int[] screen = nativeAspect ? PhoneDisplay.screenSize(c) : new int[]{0, 0};
             try {
                 display = new PhoneDisplay(prefs.getInt(PhoneDisplay.WIDTH, 390), quality,
-                        power != null && power.isPowerSaveMode()).effective(extra);
+                        power != null && power.isPowerSaveMode(),
+                        nativeAspect, screen[0], screen[1]).effective(extra);
             } catch (IllegalArgumentException e) {
                 return launchFailed(c, boot, "Invalid phone display option", e);
             }

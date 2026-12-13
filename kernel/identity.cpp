@@ -68,20 +68,24 @@ const Identity& get() {
 unsigned display_scale() { return g_scale; }
 
 bool configure_display(const char* spec) {
-  if (!phone()) return false;
-  // Accept only the phone layouts offered by the app. No changes to the stored identity.
+  if (!phone() || !spec) return false;
+  // Accept phone layouts offered by the app: standard 19.5:9 or native-screen aspect ratio
+  // (clamped to portrait phone proportions, even points so 2x/3x backing scales match).
+  unsigned w = 0, h = 0, scale = 0;
+  char tail = 0;
+  if (sscanf(spec, "%ux%u@%u%c", &w, &h, &scale, &tail) != 3) return false;
+  if (scale != 2u && scale != 3u) return false;
   for (unsigned points : {320u, 346u, 390u, 460u, 520u}) {
-    for (unsigned scale : {2u, 3u}) {
-      unsigned w = points * scale, h = 2 * ((points * 422 + 195) / 390) * scale;
-      char mode[32];
-      snprintf(mode, sizeof mode, "%ux%u@%u", w, h, scale);
-      if (strcmp(spec, mode)) continue;
-      g_id.panel_width = w;
-      g_id.panel_height = h;
-      g_id.panel_ppi = (460 * w + 585) / 1170;
-      g_scale = scale;
-      return true;
-    }
+    if (w != points * scale) continue;
+    unsigned std_h = 2 * ((points * 422 + 195) / 390) * scale;
+    bool valid_h = (h == std_h) ||
+                   (h % (2 * scale) == 0 && h * 100 >= w * 170 && h * 100 <= w * 255);
+    if (!valid_h) return false;
+    g_id.panel_width = w;
+    g_id.panel_height = h;
+    g_id.panel_ppi = (460 * w + 585) / 1170;
+    g_scale = scale;
+    return true;
   }
   return false;
 }
